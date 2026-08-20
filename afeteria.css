@@ -1,0 +1,1449 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #14243b 0%,
+            #07101d 45%,
+            #02060d 100%
+        );
+
+    color: #e9d9bb;
+
+    font-family: "Poppins", sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   VARIÁVEIS
+========================================= */
+
+:root {
+
+    --azul-escuro: #030914;
+
+    --azul: #071525;
+
+    --azul-claro: #0d1d32;
+
+    --dourado: #c9954d;
+
+    --dourado-claro: #efd09a;
+
+    --creme: #ead9b8;
+
+    --marrom: #513019;
+
+    --texto: #c9c0ae;
+
+    --borda: rgba(201, 149, 77, .55);
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.cabecalho {
+
+    height: 78px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background:
+        rgba(2, 7, 15, .96);
+
+    border-bottom:
+        1px solid var(--borda);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+/* LOGO */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    text-decoration: none;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+.lua {
+
+    font-size: 43px;
+
+    line-height: 1;
+
+}
+
+.logo strong {
+
+    display: block;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+}
+
+.logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* =========================================
+   MENU
+========================================= */
+
+.menu {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 32px;
+
+}
+
+.menu a {
+
+    position: relative;
+
+    padding: 28px 0;
+
+    color: #d8cbb3;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    transition: .3s;
+
+}
+
+.menu a:hover,
+.menu a.ativo {
+
+    color: var(--dourado-claro);
+
+}
+
+.menu a.ativo::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 16px;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    background: var(--dourado);
+
+}
+
+
+/* =========================================
+   AÇÕES
+========================================= */
+
+.acoes {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+.acoes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--borda);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+.acoes button:hover {
+
+    background: var(--dourado);
+
+    color: #050c16;
+
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    min-height: 600px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    position: relative;
+
+    background:
+
+        linear-gradient(
+            rgba(2, 7, 15, .25),
+            rgba(2, 7, 15, .82)
+        ),
+
+        url("../img/cafeteria-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-bottom:
+        1px solid var(--borda);
+
+}
+
+
+/* estrelas */
+
+.hero::before {
+
+    content: "✦     ·        ✧       ·       ✦       ·       ✧";
+
+    position: absolute;
+
+    top: 45px;
+
+    width: 100%;
+
+    color: var(--dourado);
+
+    opacity: .8;
+
+    letter-spacing: 25px;
+
+    pointer-events: none;
+
+}
+
+
+.hero-conteudo {
+
+    max-width: 850px;
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+.subtitulo {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.hero h1 {
+
+    margin: 20px 0;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: clamp(38px, 6vw, 68px);
+
+    line-height: 1.15;
+
+    font-weight: 400;
+
+    color: #f0dfbd;
+
+    text-shadow:
+        0 5px 25px rgba(0,0,0,.8);
+
+}
+
+.hero h1 span {
+
+    color: var(--dourado-claro);
+
+    display: block;
+
+}
+
+
+.hero p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #d0c5b0;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.hero-botoes {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-top: 30px;
+
+}
+
+
+.botao {
+
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+
+    transition: .3s;
+
+}
+
+
+.botao:hover {
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+}
+
+
+.botao.principal {
+
+    background:
+        linear-gradient(
+            135deg,
+            #8f5c28,
+            #c9954d
+        );
+
+    color: white;
+
+}
+
+
+.botao.principal:hover {
+
+    background: #e0b66e;
+
+}
+
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.introducao {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 65px 20px 45px;
+
+    text-align: center;
+
+}
+
+
+.introducao .linha {
+
+    width: 80px;
+
+    height: 1px;
+
+    background: var(--dourado);
+
+    margin: auto;
+
+}
+
+
+.introducao > span {
+
+    display: block;
+
+    color: var(--dourado);
+
+    margin: 12px;
+
+}
+
+
+.introducao h2 {
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 30px;
+
+    font-weight: 400;
+
+    color: var(--dourado-claro);
+
+}
+
+
+.introducao p {
+
+    margin-top: 12px;
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   CARDÁPIO
+========================================= */
+
+.cardapio {
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    padding: 50px 25px 100px;
+
+}
+
+
+.titulo-secao {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+.titulo-secao > span {
+
+    color: var(--dourado);
+
+}
+
+
+.titulo-secao small {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.titulo-secao h2 {
+
+    margin-top: 5px;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+    color: var(--dourado-claro);
+
+    font-size: 34px;
+
+}
+
+
+/* =========================================
+   CATEGORIAS
+========================================= */
+
+.categorias {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-bottom: 35px;
+
+    flex-wrap: wrap;
+
+}
+
+
+.categoria {
+
+    padding: 10px 20px;
+
+    background: transparent;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+    color: #bfb39e;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    transition: .3s;
+
+}
+
+
+.categoria:hover,
+.categoria.ativa {
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+    border-color: var(--dourado);
+
+}
+
+
+/* =========================================
+   PRODUTOS
+========================================= */
+
+.produtos {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+}
+
+
+.produto {
+
+    background:
+        linear-gradient(
+            145deg,
+            #0b192c,
+            #040b15
+        );
+
+    border: 1px solid var(--borda);
+
+    transition: .3s;
+
+    overflow: hidden;
+
+}
+
+
+.produto:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--dourado-claro);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.35);
+
+}
+
+
+/* =========================================
+   IMAGEM PRODUTO
+========================================= */
+
+.imagem-produto {
+
+    height: 220px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+.imagem-produto img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+.produto:hover .imagem-produto img {
+
+    transform: scale(1.07);
+
+}
+
+
+.favorito {
+
+    position: absolute;
+
+    top: 12px;
+
+    right: 12px;
+
+    width: 34px;
+
+    height: 34px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+        rgba(3,9,17,.85);
+
+    border: 1px solid var(--borda);
+
+    color: var(--dourado-claro);
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   INFO PRODUTO
+========================================= */
+
+.produto-info {
+
+    padding: 20px;
+
+}
+
+
+.tipo {
+
+    color: var(--dourado);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.produto-info h3 {
+
+    margin: 6px 0 8px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+    font-size: 19px;
+
+}
+
+
+.produto-info p {
+
+    color: #aaa18f;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    min-height: 58px;
+
+}
+
+
+.produto-final {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 15px;
+
+    padding-top: 12px;
+
+    border-top:
+        1px solid rgba(201,149,77,.2);
+
+}
+
+
+.produto-final strong {
+
+    color: var(--dourado-claro);
+
+    font-size: 15px;
+
+}
+
+
+.produto-final button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border: 1px solid var(--dourado);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    transition: .3s;
+
+}
+
+
+.produto-final button:hover {
+
+    background: var(--dourado);
+
+    color: #050c16;
+
+}
+
+
+/* =========================================
+   CANTINHO
+========================================= */
+
+.cantinho {
+
+    max-width: 1200px;
+
+    margin: 0 auto 100px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    background: #071321;
+
+    border: 1px solid var(--borda);
+
+}
+
+
+.cantinho-imagem {
+
+    min-height: 480px;
+
+}
+
+
+.cantinho-imagem img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.cantinho-texto {
+
+    padding: 55px;
+
+    display: flex;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+}
+
+
+.cantinho-texto > span {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.cantinho-texto h2 {
+
+    margin: 18px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 35px;
+
+    line-height: 1.3;
+
+    font-weight: 400;
+
+}
+
+
+.cantinho-texto > p {
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+    line-height: 1.9;
+
+}
+
+
+/* BENEFÍCIOS */
+
+.beneficios {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 12px;
+
+    margin: 30px 0;
+
+}
+
+
+.beneficios div {
+
+    text-align: center;
+
+}
+
+
+.beneficios span {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 48px;
+
+    height: 48px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado);
+
+}
+
+
+.beneficios p {
+
+    margin-top: 8px;
+
+    color: #a89e8b;
+
+    font-size: 9px;
+
+}
+
+
+/* =========================================
+   EXPERIÊNCIA
+========================================= */
+
+.experiencia {
+
+    max-width: 1150px;
+
+    margin: auto;
+
+    padding: 20px 25px 100px;
+
+}
+
+
+.experiencias {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 20px;
+
+}
+
+
+.experiencia-item {
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    background: rgba(5,14,25,.7);
+
+    border: 1px solid rgba(201,149,77,.35);
+
+}
+
+
+.experiencia-item > span {
+
+    font-size: 35px;
+
+    color: var(--dourado);
+
+}
+
+
+.experiencia-item h3 {
+
+    margin: 12px 0 8px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+    font-size: 17px;
+
+}
+
+
+.experiencia-item p {
+
+    color: #9e9688;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   PEDIDO
+========================================= */
+
+.pedido {
+
+    min-height: 350px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    background:
+
+        linear-gradient(
+            rgba(2,7,15,.65),
+            rgba(2,7,15,.9)
+        ),
+
+        url("../img/cafeteria-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-top:
+        1px solid var(--borda);
+
+    border-bottom:
+        1px solid var(--borda);
+
+}
+
+
+.pedido span {
+
+    font-size: 45px;
+
+}
+
+
+.pedido h2 {
+
+    margin: 10px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+
+}
+
+
+.pedido p {
+
+    max-width: 600px;
+
+    margin: 0 auto 25px;
+
+    color: #c1b7a4;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 60px 6%;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 2fr 1fr 1fr 1fr;
+
+    gap: 35px;
+
+    background: #030914;
+
+    border-top:
+        1px solid var(--borda);
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    gap: 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.footer-logo > span {
+
+    font-size: 45px;
+
+}
+
+
+.footer-logo strong {
+
+    display: block;
+
+    font-size: 16px;
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.footer-text p {
+
+    color: #aaa18f;
+
+    font-size: 11px;
+
+    max-width: 300px;
+
+}
+
+
+.social {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+}
+
+
+.footer-coluna h4 {
+
+    margin-bottom: 8px;
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 11px;
+
+}
+
+
+.footer-coluna a {
+
+    color: #aaa18f;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    transition: .3s;
+
+}
+
+
+.footer-coluna a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.copyright {
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: var(--dourado);
+
+    background: #02060d;
+
+    border-top:
+        1px solid rgba(201,149,77,.2);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1050px) {
+
+    .produtos {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+
+    .cantinho {
+
+        margin-left: 20px;
+
+        margin-right: 20px;
+
+    }
+
+
+    footer {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .cabecalho {
+
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        order: 3;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+
+    .menu a {
+
+        padding: 8px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .menu a.ativo::after {
+
+        bottom: 0;
+
+    }
+
+
+    .cantinho {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .cantinho-imagem {
+
+        min-height: 300px;
+
+    }
+
+
+    .experiencias {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero {
+
+        min-height: 520px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .hero-botoes {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+
+    .produtos {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .beneficios {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+
+    .experiencias {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    footer {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .cantinho-texto {
+
+        padding: 35px 25px;
+
+    }
+
+
+    .cantinho-texto h2 {
+
+        font-size: 28px;
+
+    }
+
+}

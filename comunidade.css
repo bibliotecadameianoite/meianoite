@@ -1,0 +1,1603 @@
+/* =========================================
+   CONFIGURAÇÕES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #14243b 0%,
+            #07101d 45%,
+            #02060d 100%
+        );
+
+    color: #e9d9bb;
+
+    font-family: "Poppins", sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+:root {
+
+    --azul-escuro: #030914;
+
+    --azul: #071525;
+
+    --azul-claro: #0d1d32;
+
+    --dourado: #c9954d;
+
+    --dourado-claro: #efd09a;
+
+    --creme: #ead9b8;
+
+    --texto: #c9c0ae;
+
+    --borda: rgba(201,149,77,.55);
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.cabecalho {
+
+    height: 78px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(2,7,15,.96);
+
+    border-bottom: 1px solid var(--borda);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    text-decoration: none;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.lua {
+
+    font-size: 43px;
+
+}
+
+
+.logo strong {
+
+    display: block;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.menu {
+
+    display: flex;
+
+    gap: 32px;
+
+}
+
+
+.menu a {
+
+    position: relative;
+
+    padding: 28px 0;
+
+    color: #d8cbb3;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    transition: .3s;
+
+}
+
+
+.menu a:hover,
+.menu a.ativo {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.menu a.ativo::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 16px;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    background: var(--dourado);
+
+}
+
+
+.acoes {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+.acoes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--borda);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    min-height: 530px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    position: relative;
+
+    background:
+
+        linear-gradient(
+            rgba(2,7,15,.35),
+            rgba(2,7,15,.90)
+        ),
+
+        url("../img/comunidade-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.hero-conteudo {
+
+    max-width: 800px;
+
+}
+
+
+.subtitulo {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.hero h1 {
+
+    margin: 20px 0;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: clamp(40px,6vw,65px);
+
+    line-height: 1.2;
+
+    font-weight: 400;
+
+    color: #f0dfbd;
+
+}
+
+
+.hero h1 span {
+
+    display: block;
+
+    color: var(--dourado-claro);
+
+}
+
+
+.hero p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #d0c5b0;
+
+    font-size: 14px;
+
+}
+
+
+.hero-botoes {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.botao {
+
+    display: inline-block;
+
+    padding: 11px 24px;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    transition: .3s;
+
+}
+
+
+.botao:hover {
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+}
+
+
+.botao.principal {
+
+    margin-top: 28px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #8f5c28,
+            #c9954d
+        );
+
+    color: white;
+
+}
+
+
+.botao.pequeno {
+
+    padding: 8px 13px;
+
+    background: transparent;
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.introducao {
+
+    max-width: 800px;
+
+    margin: auto;
+
+    padding: 70px 20px 45px;
+
+    text-align: center;
+
+}
+
+
+.ornamento {
+
+    color: var(--dourado);
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.introducao h2 {
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 30px;
+
+    font-weight: 400;
+
+}
+
+
+.introducao p {
+
+    margin-top: 12px;
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   ESTATÍSTICAS
+========================================= */
+
+.estatisticas {
+
+    max-width: 1000px;
+
+    margin: 20px auto 80px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    background: #071321;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+}
+
+
+.estatistica {
+
+    padding: 25px;
+
+    text-align: center;
+
+    border-right:
+        1px solid rgba(201,149,77,.25);
+
+}
+
+
+.estatistica:last-child {
+
+    border-right: none;
+
+}
+
+
+.estatistica span {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 24px;
+
+}
+
+
+.estatistica strong {
+
+    display: block;
+
+    margin-top: 5px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 25px;
+
+    font-weight: 400;
+
+}
+
+
+.estatistica small {
+
+    color: #928b7d;
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* =========================================
+   SEÇÕES
+========================================= */
+
+.forum,
+.resenhas,
+.leitores {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 40px 25px 100px;
+
+}
+
+
+.titulo-secao {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+.titulo-secao > span {
+
+    color: var(--dourado);
+
+}
+
+
+.titulo-secao small {
+
+    color: var(--dourado);
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.titulo-secao h2 {
+
+    margin-top: 5px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 32px;
+
+    font-weight: 400;
+
+}
+
+
+/* =========================================
+   FÓRUM
+========================================= */
+
+.forum-layout {
+
+    display: grid;
+
+    grid-template-columns: 1fr 280px;
+
+    gap: 20px;
+
+}
+
+
+.discussoes {
+
+    background: #071321;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+    padding: 22px;
+
+}
+
+
+.forum-topo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 15px;
+
+}
+
+
+.forum-topo h3 {
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+    font-size: 18px;
+
+}
+
+
+.discussao {
+
+    display: grid;
+
+    grid-template-columns: 55px 1fr 25px;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px 5px;
+
+    border-top:
+        1px solid rgba(201,149,77,.18);
+
+    transition: .3s;
+
+}
+
+
+.discussao:hover {
+
+    background: rgba(201,149,77,.04);
+
+}
+
+
+.avatar {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    border: 1px solid var(--dourado);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--dourado);
+
+}
+
+
+.avatar img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.discussao-info h4 {
+
+    color: #decda9;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+}
+
+
+.discussao-info p {
+
+    color: #938c7d;
+
+    font-size: 10px;
+
+}
+
+
+.discussao-info span {
+
+    color: #756f63;
+
+    font-size: 8px;
+
+}
+
+
+.seta {
+
+    color: var(--dourado);
+
+    font-size: 22px;
+
+}
+
+
+/* =========================================
+   CATEGORIAS
+========================================= */
+
+.categorias {
+
+    padding: 25px;
+
+    background: #071321;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+}
+
+
+.categorias h3 {
+
+    margin-bottom: 15px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+}
+
+
+.categorias a {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 12px 0;
+
+    border-bottom:
+        1px solid rgba(201,149,77,.15);
+
+    color: #b9ae98;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+}
+
+
+.categorias a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.categorias span {
+
+    color: var(--dourado);
+
+}
+
+
+/* =========================================
+   RESENHAS
+========================================= */
+
+.resenhas {
+
+    max-width: 1200px;
+
+}
+
+
+.resenhas-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 18px;
+
+}
+
+
+.resenha {
+
+    padding: 15px;
+
+    background: #071321;
+
+    border: 1px solid rgba(201,149,77,.35);
+
+    transition: .3s;
+
+}
+
+
+.resenha:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--dourado);
+
+}
+
+
+.resenha-imagem {
+
+    height: 220px;
+
+    overflow: hidden;
+
+}
+
+
+.resenha-imagem img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.estrelas {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    letter-spacing: 3px;
+
+    font-size: 11px;
+
+}
+
+
+.resenha h3 {
+
+    margin: 8px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 17px;
+
+    font-weight: 400;
+
+}
+
+
+.resenha p {
+
+    color: #9f9788;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+}
+
+
+.autor {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin-top: 15px;
+
+    color: #b6ab96;
+
+    font-size: 10px;
+
+}
+
+
+.mini-avatar {
+
+    width: 28px;
+
+    height: 28px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado);
+
+}
+
+
+.centralizar {
+
+    text-align: center;
+
+    margin-top: 35px;
+
+}
+
+
+/* =========================================
+   LEITORES
+========================================= */
+
+.leitores-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap: 20px;
+
+}
+
+
+.leitor-card {
+
+    text-align: center;
+
+    padding: 30px 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0b192c,
+            #040b15
+        );
+
+    border: 1px solid rgba(201,149,77,.4);
+
+}
+
+
+.foto-leitor {
+
+    width: 100px;
+
+    height: 100px;
+
+    margin: auto;
+
+    position: relative;
+
+}
+
+
+.foto-leitor img {
+
+    width: 100%;
+
+    height: 100%;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 2px solid var(--dourado);
+
+}
+
+
+.foto-leitor > span {
+
+    position: absolute;
+
+    right: 0;
+
+    bottom: 0;
+
+    width: 25px;
+
+    height: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+    font-weight: bold;
+
+    font-size: 11px;
+
+}
+
+
+.leitor-card h3 {
+
+    margin-top: 15px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+}
+
+
+.leitor-card p {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.leitor-card small {
+
+    display: block;
+
+    margin-top: 10px;
+
+    color: #8e8779;
+
+    font-size: 9px;
+
+    font-style: italic;
+
+}
+
+
+/* =========================================
+   DESAFIO
+========================================= */
+
+.desafio {
+
+    padding: 100px 20px;
+
+    text-align: center;
+
+    background:
+
+        linear-gradient(
+            rgba(3,9,17,.80),
+            rgba(3,9,17,.94)
+        ),
+
+        url("../img/comunidade-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-top: 1px solid var(--borda);
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.desafio-conteudo {
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+
+.icone {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 50px;
+
+}
+
+
+.desafio small {
+
+    color: var(--dourado);
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.desafio h2 {
+
+    margin: 12px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+
+}
+
+
+.desafio p {
+
+    color: #aaa18f;
+
+    font-size: 12px;
+
+}
+
+
+.progresso {
+
+    max-width: 500px;
+
+    margin: 25px auto;
+
+}
+
+
+.progresso-topo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #aaa18f;
+
+    font-size: 10px;
+
+}
+
+
+.progresso-topo strong {
+
+    color: var(--dourado);
+
+}
+
+
+.barra {
+
+    height: 7px;
+
+    margin-top: 8px;
+
+    background: #172438;
+
+    border: 1px solid rgba(201,149,77,.3);
+
+}
+
+
+.barra div {
+
+    width: 60%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #8f5c28,
+            #d7a35a
+        );
+
+}
+
+
+/* =========================================
+   FRASE
+========================================= */
+
+.frase {
+
+    padding: 90px 20px;
+
+    text-align: center;
+
+}
+
+
+.frase-conteudo {
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+
+.frase-conteudo > span {
+
+    color: var(--dourado);
+
+    font-family: Georgia, serif;
+
+    font-size: 70px;
+
+}
+
+
+.frase p {
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 23px;
+
+    font-style: italic;
+
+    line-height: 1.7;
+
+}
+
+
+.frase small {
+
+    display: block;
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 60px 6%;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 2fr 1fr 1fr 1fr;
+
+    gap: 35px;
+
+    background: #030914;
+
+    border-top: 1px solid var(--borda);
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    gap: 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.footer-logo > span {
+
+    font-size: 45px;
+
+}
+
+
+.footer-logo strong {
+
+    display: block;
+
+    font-size: 16px;
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.footer-text p {
+
+    color: #aaa18f;
+
+    font-size: 11px;
+
+    max-width: 300px;
+
+}
+
+
+.social {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+}
+
+
+.footer-coluna h4 {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 11px;
+
+}
+
+
+.footer-coluna a {
+
+    color: #aaa18f;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.copyright {
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: var(--dourado);
+
+    background: #02060d;
+
+    border-top: 1px solid rgba(201,149,77,.2);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 950px) {
+
+    .forum-layout {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    footer {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .cabecalho {
+
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        order: 3;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+
+    .menu a {
+
+        padding: 8px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .estatisticas {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+        margin-left: 20px;
+
+        margin-right: 20px;
+
+    }
+
+
+    .estatistica:nth-child(2) {
+
+        border-right: none;
+
+    }
+
+
+    .estatistica:nth-child(3),
+    .estatistica:nth-child(4) {
+
+        border-top:
+            1px solid rgba(201,149,77,.25);
+
+    }
+
+
+    .resenhas-grid,
+    .leitores-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .discussao {
+
+        grid-template-columns:
+            45px 1fr;
+
+    }
+
+
+    .discussao .seta {
+
+        display: none;
+
+    }
+
+
+    .estatisticas {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .estatistica {
+
+        border-right: none;
+
+        border-bottom:
+            1px solid rgba(201,149,77,.25);
+
+    }
+
+
+    .estatistica:last-child {
+
+        border-bottom: none;
+
+    }
+
+
+    .forum-topo {
+
+        align-items: flex-start;
+
+        gap: 10px;
+
+        flex-direction: column;
+
+    }
+
+
+    .desafio h2 {
+
+        font-size: 28px;
+
+    }
+
+
+    .frase p {
+
+        font-size: 18px;
+
+    }
+
+
+    footer {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

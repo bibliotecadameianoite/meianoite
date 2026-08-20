@@ -1,0 +1,1436 @@
+/* =========================================
+   CONFIGURAÇÕES
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #14243b 0%,
+            #07101d 45%,
+            #02060d 100%
+        );
+
+    color: #e9d9bb;
+
+    font-family: "Poppins", sans-serif;
+
+    line-height: 1.6;
+
+}
+
+
+:root {
+
+    --azul-escuro: #030914;
+
+    --azul: #071525;
+
+    --azul-claro: #0d1d32;
+
+    --dourado: #c9954d;
+
+    --dourado-claro: #efd09a;
+
+    --creme: #ead9b8;
+
+    --texto: #c9c0ae;
+
+    --borda: rgba(201,149,77,.55);
+
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.cabecalho {
+
+    height: 78px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(2,7,15,.96);
+
+    border-bottom: 1px solid var(--borda);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    text-decoration: none;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.lua {
+
+    font-size: 43px;
+
+}
+
+
+.logo strong {
+
+    display: block;
+
+    font-size: 17px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.menu {
+
+    display: flex;
+
+    gap: 32px;
+
+}
+
+
+.menu a {
+
+    position: relative;
+
+    padding: 28px 0;
+
+    color: #d8cbb3;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    text-transform: uppercase;
+
+    transition: .3s;
+
+}
+
+
+.menu a:hover,
+.menu a.ativo {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.menu a.ativo::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 16px;
+
+    left: 0;
+
+    width: 100%;
+
+    height: 2px;
+
+    background: var(--dourado);
+
+}
+
+
+.acoes {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+.acoes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--borda);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+    cursor: pointer;
+
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+
+    min-height: 560px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    position: relative;
+
+    background:
+
+        linear-gradient(
+            rgba(2,7,15,.30),
+            rgba(2,7,15,.88)
+        ),
+
+        url("../img/eventos-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.hero-conteudo {
+
+    max-width: 800px;
+
+}
+
+
+.subtitulo {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.hero h1 {
+
+    margin: 20px 0;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: clamp(40px,6vw,68px);
+
+    line-height: 1.2;
+
+    font-weight: 400;
+
+    color: #f0dfbd;
+
+}
+
+
+.hero h1 span {
+
+    display: block;
+
+    color: var(--dourado-claro);
+
+}
+
+
+.hero p {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    color: #d0c5b0;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.botao {
+
+    display: inline-block;
+
+    padding: 11px 24px;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    transition: .3s;
+
+}
+
+
+.botao:hover {
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+}
+
+
+.botao.principal {
+
+    margin-top: 28px;
+
+    background: linear-gradient(
+        135deg,
+        #8f5c28,
+        #c9954d
+    );
+
+    color: white;
+
+}
+
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.introducao {
+
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 65px 20px 40px;
+
+    text-align: center;
+
+}
+
+
+.introducao .linha {
+
+    width: 80px;
+
+    height: 1px;
+
+    background: var(--dourado);
+
+    margin: auto;
+
+}
+
+
+.introducao > span {
+
+    display: block;
+
+    color: var(--dourado);
+
+    margin: 12px;
+
+}
+
+
+.introducao h2 {
+
+    font-family: "Libre Baskerville", serif;
+
+    color: var(--dourado-claro);
+
+    font-size: 29px;
+
+    font-weight: 400;
+
+}
+
+
+.introducao p {
+
+    margin-top: 12px;
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   EVENTOS
+========================================= */
+
+.eventos {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 30px 25px 100px;
+
+}
+
+
+.titulo-secao {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+
+}
+
+
+.titulo-secao > span {
+
+    color: var(--dourado);
+
+}
+
+
+.titulo-secao small {
+
+    color: var(--dourado);
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.titulo-secao h2 {
+
+    margin-top: 5px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 33px;
+
+    font-weight: 400;
+
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.filtros {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 40px;
+
+}
+
+
+.filtro {
+
+    padding: 10px 18px;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+    background: transparent;
+
+    color: #bfb39e;
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    transition: .3s;
+
+}
+
+
+.filtro:hover,
+.filtro.ativo {
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+}
+
+
+/* =========================================
+   EVENTO CARD
+========================================= */
+
+.evento-card {
+
+    display: grid;
+
+    grid-template-columns:
+        270px 100px 1fr;
+
+    min-height: 250px;
+
+    margin-bottom: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #0b192c,
+            #040b15
+        );
+
+    border: 1px solid rgba(201,149,77,.45);
+
+    overflow: hidden;
+
+    transition: .3s;
+
+}
+
+
+.evento-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--dourado);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.35);
+
+}
+
+
+.evento-card.destaque {
+
+    border-color: var(--dourado);
+
+    box-shadow:
+        0 0 25px rgba(201,149,77,.08);
+
+}
+
+
+/* =========================================
+   IMAGEM
+========================================= */
+
+.evento-imagem {
+
+    position: relative;
+
+    min-height: 250px;
+
+}
+
+
+.evento-imagem img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.categoria {
+
+    position: absolute;
+
+    left: 12px;
+
+    bottom: 12px;
+
+    padding: 6px 10px;
+
+    background:
+        rgba(3,9,17,.9);
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado-claro);
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   DATA
+========================================= */
+
+.evento-data {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-direction: column;
+
+    border-right:
+        1px solid rgba(201,149,77,.25);
+
+}
+
+
+.evento-data strong {
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+
+}
+
+
+.evento-data span {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+}
+
+
+/* =========================================
+   CONTEÚDO
+========================================= */
+
+.evento-conteudo {
+
+    padding: 28px 30px;
+
+}
+
+
+.horario {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.evento-conteudo h3 {
+
+    margin: 7px 0 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 24px;
+
+    font-weight: 400;
+
+}
+
+
+.evento-conteudo p {
+
+    color: #aaa18f;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+
+    max-width: 650px;
+
+}
+
+
+.evento-local {
+
+    margin-top: 15px;
+
+    color: #c0b5a2;
+
+    font-size: 10px;
+
+}
+
+
+.evento-local span {
+
+    color: var(--dourado);
+
+    margin-right: 5px;
+
+}
+
+
+/* =========================================
+   FOOTER DO EVENTO
+========================================= */
+
+.evento-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-top: 18px;
+
+    padding-top: 15px;
+
+    border-top:
+        1px solid rgba(201,149,77,.2);
+
+}
+
+
+.vagas {
+
+    color: #a9a18e;
+
+    font-size: 9px;
+
+}
+
+
+.vagas::first-letter {
+
+    color: #c9954d;
+
+}
+
+
+/* =========================================
+   EXPERIÊNCIA
+========================================= */
+
+.experiencia {
+
+    min-height: 480px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+    background:
+
+        linear-gradient(
+            rgba(2,7,15,.72),
+            rgba(2,7,15,.92)
+        ),
+
+        url("../img/eventos-banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-top: 1px solid var(--borda);
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.experiencia-conteudo {
+
+    max-width: 700px;
+
+}
+
+
+.lua-grande {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 60px;
+
+}
+
+
+.experiencia small {
+
+    color: var(--dourado);
+
+    letter-spacing: 4px;
+
+    font-size: 10px;
+
+}
+
+
+.experiencia h2 {
+
+    margin: 15px 0;
+
+    color: #ead9b8;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 42px;
+
+    font-weight: 400;
+
+}
+
+
+.experiencia h2 span {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.experiencia p {
+
+    color: #bdb4a3;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================
+   CALENDÁRIO
+========================================= */
+
+.calendario {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 90px 25px;
+
+}
+
+
+.mes {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 35px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.mes h3 {
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+    font-weight: 400;
+
+    letter-spacing: 2px;
+
+}
+
+
+.mes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    background: transparent;
+
+    border: 1px solid var(--borda);
+
+    color: var(--dourado);
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+}
+
+
+.dias {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4,1fr);
+
+    gap: 15px;
+
+}
+
+
+.dia {
+
+    padding: 25px 15px;
+
+    text-align: center;
+
+    background: #071321;
+
+    border: 1px solid rgba(201,149,77,.35);
+
+}
+
+
+.dia > span {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 30px;
+
+}
+
+
+.dia strong {
+
+    display: block;
+
+    margin: 8px 0;
+
+    color: var(--dourado-claro);
+
+    font-size: 12px;
+
+}
+
+
+.dia small {
+
+    color: #999080;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================
+   NEWSLETTER
+========================================= */
+
+.newsletter {
+
+    padding: 80px 20px;
+
+    text-align: center;
+
+    background: #050d19;
+
+    border-top: 1px solid rgba(201,149,77,.25);
+
+}
+
+
+.newsletter > div {
+
+    max-width: 700px;
+
+    margin: auto;
+
+}
+
+
+.newsletter span {
+
+    color: var(--dourado);
+
+    font-size: 25px;
+
+}
+
+
+.newsletter h2 {
+
+    margin: 10px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-weight: 400;
+
+    font-size: 30px;
+
+}
+
+
+.newsletter p {
+
+    color: #aaa18f;
+
+    font-size: 12px;
+
+}
+
+
+.newsletter form {
+
+    display: flex;
+
+    max-width: 550px;
+
+    margin: 25px auto 0;
+
+}
+
+
+.newsletter input {
+
+    flex: 1;
+
+    padding: 13px 15px;
+
+    background: #0b192c;
+
+    border: 1px solid rgba(201,149,77,.4);
+
+    outline: none;
+
+    color: white;
+
+    font-family: inherit;
+
+}
+
+
+.newsletter button {
+
+    padding: 0 22px;
+
+    border: 1px solid var(--dourado);
+
+    background: var(--dourado);
+
+    color: #07101b;
+
+    cursor: pointer;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 60px 6%;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr 2fr 1fr 1fr 1fr;
+
+    gap: 35px;
+
+    background: #030914;
+
+    border-top: 1px solid var(--borda);
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    gap: 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.footer-logo > span {
+
+    font-size: 45px;
+
+}
+
+
+.footer-logo strong {
+
+    display: block;
+
+    font-size: 16px;
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.footer-text p {
+
+    color: #aaa18f;
+
+    font-size: 11px;
+
+    max-width: 300px;
+
+}
+
+
+.social {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+
+}
+
+
+.footer-coluna h4 {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 11px;
+
+}
+
+
+.footer-coluna a {
+
+    color: #aaa18f;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.copyright {
+
+    padding: 18px;
+
+    text-align: center;
+
+    color: var(--dourado);
+
+    background: #02060d;
+
+    border-top: 1px solid rgba(201,149,77,.2);
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 11px;
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .evento-card {
+
+        grid-template-columns:
+            220px 80px 1fr;
+
+    }
+
+
+    footer {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .cabecalho {
+
+        height: auto;
+
+        padding: 15px 20px;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        order: 3;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+
+    .menu a {
+
+        padding: 8px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .evento-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .evento-imagem {
+
+        min-height: 250px;
+
+    }
+
+
+    .evento-data {
+
+        padding: 15px;
+
+        flex-direction: row;
+
+        gap: 10px;
+
+        justify-content: flex-start;
+
+        border-right: 0;
+
+        border-bottom: 1px solid rgba(201,149,77,.25);
+
+    }
+
+
+    .evento-data strong {
+
+        font-size: 28px;
+
+    }
+
+
+    .dias {
+
+        grid-template-columns:
+            repeat(2,1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+
+        font-size: 38px;
+
+    }
+
+
+    .filtros {
+
+        flex-direction: column;
+
+    }
+
+
+    .filtro {
+
+        width: 100%;
+
+    }
+
+
+    .evento-conteudo {
+
+        padding: 22px;
+
+    }
+
+
+    .experiencia h2 {
+
+        font-size: 30px;
+
+    }
+
+
+    .dias {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .newsletter form {
+
+        flex-direction: column;
+
+        gap: 10px;
+
+    }
+
+
+    .newsletter button {
+
+        padding: 14px;
+
+    }
+
+
+    footer {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
