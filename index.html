@@ -1,105 +1,561 @@
-
 <!DOCTYPE html>
-
 <html lang="pt-BR">
+
 <head>
-<meta charset="utf-8"/>
-<title>Loja Online - Corrigido</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
-<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
-<script src="js/firebase-config.js"></script>
-<script defer="" src="js/main.js"></script>
-<style>
-.card {
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-</style></head>
-<body class="bg-light">
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
-<div class="container d-flex justify-content-between align-items-center">
-<a class="navbar-brand" href="https://professorjacksonmarques.github.io/firebase/index.html">🛍️ Loja Online</a>
-<div>
-<button class="btn btn-outline-secondary me-2 d-none" id="btn-admin" onclick="window.location.href='admin.html'">Admin</button>
-<button class="btn btn-outline-primary me-2" id="btn-login" onclick="abrirLogin()">Entrar</button>
-<button class="btn btn-outline-secondary d-none" id="btn-logout" onclick="logout()">Sair</button>
-</div>
-</div>
-</nav>
-<!-- Modo escuro -->
-<div class="form-check form-switch text-end me-3 mt-2">
-<input class="form-check-input" id="modoEscuroToggle" onchange="alternarModoEscuro()" type="checkbox"/>
-<label class="form-check-label" for="modoEscuroToggle">Modo escuro</label>
-</div>
-<script>
-    function alternarModoEscuro() {
-      document.body.classList.toggle('bg-dark');
-      document.body.classList.toggle('text-light');
-      document.querySelectorAll('.card').forEach(card => card.classList.toggle('bg-secondary'));
-    }
-  </script>
-<div class="container mt-4">
-<!-- Filtros -->
-<div class="row mb-4">
-<div class="col-md-4">
-<input class="form-control" id="busca" placeholder="Buscar por nome" type="text"/>
-</div>
-<div class="col-md-3">
-<input class="form-control" id="precoMin" placeholder="Preço mínimo" type="number"/>
-</div>
-<div class="col-md-3">
-<input class="form-control" id="precoMax" placeholder="Preço máximo" type="number"/>
-</div>
-<div class="col-md-2">
-<button class="btn btn-primary w-100" onclick="aplicarFiltros()">Filtrar</button>
-</div>
-</div>
-<!-- Produtos -->
-<div class="row mb-5 row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4" id="produtos"></div>
-<!-- Carrinho -->
-<h2 class="mt-5">🛒 Meu Carrinho</h2>
-<ul class="list-group mb-3" id="carrinho"></ul>
-<button class="btn btn-success mb-5" onclick="finalizarCompra()">Finalizar Compra</button>
-</div>
-<!-- Modal de login/cadastro -->
-<div class="modal fade" id="loginModal" tabindex="-1">
-<div class="modal-dialog">
-<div class="modal-content">
-<div class="modal-header">
-<h5 class="modal-title">Acesso ao Sistema</h5>
-<button class="btn-close" data-bs-dismiss="modal" type="button"></button>
-</div>
-<div class="modal-body">
-<input class="form-control mb-2" id="email" placeholder="Email" type="email"/>
-<input class="form-control mb-3" id="senha" placeholder="Senha" type="password"/>
-<button class="btn btn-primary w-100 mb-2" onclick="login()">Entrar</button>
-<hr/>
-<input class="form-control mb-2" id="emailCadastro" placeholder="Novo Email" type="email"/>
-<input class="form-control mb-2" id="senhaCadastro" placeholder="Nova Senha" type="password"/>
-<button class="btn btn-success w-100" onclick="cadastrar()">Cadastrar</button>
-</div>
-</div>
-</div>
-</div>
-<!-- Scripts finais -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-    document.addEventListener("DOMContentLoaded", function () {
-      carregarProdutos();
-    });
-  </script>
-<!-- Rodapé -->
-<footer class="bg-dark text-light py-4 mt-5">
-<div class="container text-center">
-<p class="mb-1">© 2025 Loja Online - Todos os direitos reservados.</p>
-<p class="mb-0"><small>Desenvolvido com ♥ usando Firebase &amp; Bootstrap</small></p>
-</div>
-</footer>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca da Meia-Noite</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ESTRELAS -->
+    <div class="stars"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="#" class="logo">
+            <span class="lua">☾</span>
+
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
+        </a>
+
+        <nav class="menu">
+            <a href="index.html" class="ativo">Início</a>
+            <a href="bibiotleca.html">Biblioteca</a>
+            <a href="#">Cafeteria</a>
+            <a href="#">Eventos</a>
+            <a href="#">Comunidade</a>
+        </nav>
+
+        <div class="acoes">
+            <button>⌕</button>
+            <button>♙</button>
+            <button>♧</button>
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-conteudo">
+
+                <span class="pequeno-titulo">✦ UM LUGAR ENTRE HISTÓRIAS E SONHOS ✦</span>
+
+                <h1>
+                    Bem-vindo à
+                    <span>Biblioteca da Meia-Noite</span>
+                </h1>
+
+                <p class="frase">
+                    Onde cada página ilumina a noite
+                    e cada café aquece a alma.
+                </p>
+
+                <p class="descricao">
+                    Explore histórias, descubra novos sabores e encontre
+                    um espaço para relaxar, estudar e viver novas experiências.
+                </p>
+
+                <div class="botoes">
+
+                    <a href="#" class="btn btn-principal">
+                        📖 Explorar Biblioteca
+                    </a>
+
+                    <a href="#" class="btn">
+                        ☕ Ver Cardápio
+                    </a>
+
+                </div>
+
+                <div class="scroll">
+                    ↓
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= INTRO ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Uma biblioteca para todos os momentos</h2>
+
+                <span>✦</span>
+
+            </div>
+
+            <p class="subtitulo">
+                Na Biblioteca da Meia-Noite, livros, café e tranquilidade
+                se encontram em um único lugar.
+            </p>
+
+
+            <div class="cards-principais">
+
+                <article class="card-principal">
+
+                    <div class="icone">📖</div>
+
+                    <h3>Biblioteca Virtual</h3>
+
+                    <p>
+                        Explore milhares de histórias, encontre seus
+                        próximos favoritos e descubra novos autores.
+                    </p>
+
+                    <a href="#">Explorar livros</a>
+
+                </article>
+
+
+                <article class="card-principal">
+
+                    <div class="icone">☕</div>
+
+                    <h3>Cafeteria</h3>
+
+                    <p>
+                        Sabores preparados para acompanhar suas leituras,
+                        estudos e momentos de descanso.
+                    </p>
+
+                    <a href="#">Ver cardápio</a>
+
+                </article>
+
+
+                <article class="card-principal">
+
+                    <div class="icone">⌖</div>
+
+                    <h3>Tour Virtual</h3>
+
+                    <p>
+                        Explore cada ambiente da Biblioteca da Meia-Noite
+                        sem sair de casa.
+                    </p>
+
+                    <a href="#">Fazer tour</a>
+
+                </article>
+
+
+                <article class="card-principal">
+
+                    <div class="icone">♟</div>
+
+                    <h3>Comunidade</h3>
+
+                    <p>
+                        Converse com leitores, compartilhe opiniões e
+                        participe de discussões literárias.
+                    </p>
+
+                    <a href="#">Entrar na comunidade</a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DESTAQUES ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Destaques da Meia-Noite</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="destaques">
+
+
+                <article class="card-destaque imagem-livro">
+
+                    <div class="conteudo-card">
+
+                        <small>Livro em destaque</small>
+
+                        <h3>A Biblioteca da Meia-Noite</h3>
+
+                        <p>
+                            Uma história sobre escolhas, destino
+                            e as infinitas possibilidades da vida.
+                        </p>
+
+                        <a href="#">Ver livro</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="card-destaque imagem-cafe">
+
+                    <div class="conteudo-card">
+
+                        <small>Café da semana</small>
+
+                        <h3>Mocha da Meia-Noite</h3>
+
+                        <p>
+                            Chocolate, café e um toque de magia
+                            para aquecer suas melhores leituras.
+                        </p>
+
+                        <a href="#">Experimentar</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="card-destaque imagem-evento">
+
+                    <div class="conteudo-card">
+
+                        <small>Próximo evento</small>
+
+                        <h3>Noite do Terror</h3>
+
+                        <p>
+                            Uma noite dedicada às histórias que
+                            arrepiam e prendem a respiração.
+                        </p>
+
+                        <a href="#">Ver evento</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="card-destaque imagem-escrita">
+
+                    <div class="conteudo-card">
+
+                        <small>Recomendação do dia</small>
+
+                        <h3>O Nome do Vento</h3>
+
+                        <p>
+                            Uma aventura inesquecível sobre magia,
+                            música e mistérios.
+                        </p>
+
+                        <a href="#">Ver recomendação</a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CANTINHO ================= -->
+
+        <section class="cantinho">
+
+            <div class="cantinho-imagem"></div>
+
+            <div class="cantinho-conteudo">
+
+                <span class="pequeno-titulo">☾ CANTINHO DA MEIA-NOITE</span>
+
+                <h2>Seu cantinho para desacelerar.</h2>
+
+                <p>
+                    Leia algumas páginas, escute a chuva,
+                    tome um café ou simplesmente aproveite
+                    alguns minutos de tranquilidade.
+                </p>
+
+                <div class="recursos">
+
+                    <div>
+                        <span>☔</span>
+                        <small>Sons de chuva</small>
+                    </div>
+
+                    <div>
+                        <span>🔥</span>
+                        <small>Lareira</small>
+                    </div>
+
+                    <div>
+                        <span>♫</span>
+                        <small>Música ambiente</small>
+                    </div>
+
+                    <div>
+                        <span>◷</span>
+                        <small>Pomodoro</small>
+                    </div>
+
+                </div>
+
+                <a href="#" class="btn">
+                    Entrar no Cantinho
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EVENTOS ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Acontecendo na Biblioteca</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="eventos">
+
+
+                <article class="evento">
+
+                    <div class="evento-imagem evento1"></div>
+
+                    <div class="evento-info">
+
+                        <h3>Clube do Livro</h3>
+
+                        <span>24 de Maio • 19h00</span>
+
+                        <a href="#">Participar</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-imagem evento2"></div>
+
+                    <div class="evento-info">
+
+                        <h3>Noite do Terror</h3>
+
+                        <span>31 de Maio • 20h00</span>
+
+                        <a href="#">Participar</a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-imagem evento3"></div>
+
+                    <div class="evento-info">
+
+                        <h3>Oficina de Escrita</h3>
+
+                        <span>07 de Junho • 15h00</span>
+
+                        <a href="#">Participar</a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EXTRAS ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>O que a noite preparou para você?</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="extras">
+
+                <article>
+                    <span>🎁</span>
+                    <h3>Livro Surpresa</h3>
+                    <p>Receba uma recomendação aleatória.</p>
+                    <button>Descobrir</button>
+                </article>
+
+
+                <article>
+                    <span>☕</span>
+                    <h3>Café do Dia</h3>
+                    <p>Descubra uma bebida recomendada.</p>
+                    <button>Descobrir</button>
+                </article>
+
+
+                <article>
+                    <span>❝</span>
+                    <h3>Citação da Noite</h3>
+                    <p>Receba uma frase literária.</p>
+                    <button>Ver citação</button>
+                </article>
+
+
+                <article>
+                    <span>☆</span>
+                    <h3>Achado do Dia</h3>
+                    <p>Descubra um conteúdo especial.</p>
+                    <button>Explorar</button>
+                </article>
+
+
+                <div class="gato">
+
+                    <img src="img/gato.png" alt="Gato preto">
+
+                    <div class="fala">
+                        Psiu... encontrei algo
+                        escondido para você.
+                        <a href="#">Ver surpresa</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span>☾</span>
+
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
+
+        </div>
+
+
+        <div class="footer-text">
+
+            <p>
+                Um lugar onde histórias encontram pessoas
+                e cafés acompanham grandes momentos.
+            </p>
+
+            <div class="social">
+                Instagram • Facebook • Twitter • YouTube
+            </div>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>NAVEGAR</h4>
+
+            <a href="#">Biblioteca</a>
+            <a href="#">Cafeteria</a>
+            <a href="#">Eventos</a>
+            <a href="#">Comunidade</a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>INSTITUCIONAL</h4>
+
+            <a href="#">Sobre nós</a>
+            <a href="#">Contato</a>
+            <a href="#">Privacidade</a>
+            <a href="#">Termos de uso</a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>CONTATO</h4>
+
+            <p>contato@bibliotecadameianoite.com</p>
+            <p>(00) 12345-6789</p>
+            <p>Brasil</p>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        Onde cada página ilumina a noite
+        e cada café aquece a alma. ☾
+
+    </div>
+
+
 </body>
+
 </html>

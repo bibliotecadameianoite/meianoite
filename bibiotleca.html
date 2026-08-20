@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Virtual | Biblioteca da Meia-Noite</title>
+
+    <link rel="stylesheet" href="bibiotleca.css">
+
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ESTRELAS -->
+    <div class="stars"></div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+
+            <span class="lua">☾</span>
+
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
+
+        </a>
+
+
+        <nav class="menu">
+
+            <a href="index.html">Início</a>
+
+            <a href="bibiotleca.html" class="ativo">
+                Biblioteca
+            </a>
+
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
+
+            <a href="eventos.html">
+                Eventos
+            </a>
+
+            <a href="comunidade.html">
+                Comunidade
+            </a>
+
+        </nav>
+
+
+        <div class="acoes">
+
+            <button title="Pesquisar">⌕</button>
+
+            <button title="Perfil">♙</button>
+
+            <button title="Notificações">♧</button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= CONTEÚDO ================= -->
+
+    <main>
+
+
+        <!-- ================= HERO ================= -->
+
+        <section class="biblioteca-hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-conteudo">
+
+                <span class="mini-titulo">
+                    ✦ BIBLIOTECA VIRTUAL ✦
+                </span>
+
+                <h1>
+                    Biblioteca Virtual
+                </h1>
+
+                <h2>
+                    Entre em uma história e deixe a noite virar páginas.
+                </h2>
+
+                <p>
+                    Explore histórias, encontre novos autores, salve
+                    seus livros favoritos e descubra sua próxima leitura.
+                </p>
+
+
+                <!-- PESQUISA -->
+
+                <div class="barra-pesquisa">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="pesquisa"
+                        placeholder="Pesquisar por título, autor ou gênero..."
+                    >
+
+                    <button onclick="pesquisarLivros()">
+                        PESQUISAR
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CATEGORIAS ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Explore por categoria</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="categorias">
+
+                <button onclick="filtrarCategoria('todos')" class="categoria ativa">
+                    <span>♡</span>
+                    Todos
+                </button>
+
+                <button onclick="filtrarCategoria('romance')" class="categoria">
+                    <span>♡</span>
+                    Romance
+                </button>
+
+                <button onclick="filtrarCategoria('fantasia')" class="categoria">
+                    <span>♙</span>
+                    Fantasia
+                </button>
+
+                <button onclick="filtrarCategoria('misterio')" class="categoria">
+                    <span>⌕</span>
+                    Mistério
+                </button>
+
+                <button onclick="filtrarCategoria('terror')" class="categoria">
+                    <span>♙</span>
+                    Terror
+                </button>
+
+                <button onclick="filtrarCategoria('ficcao')" class="categoria">
+                    <span>◉</span>
+                    Ficção
+                </button>
+
+                <button onclick="filtrarCategoria('drama')" class="categoria">
+                    <span>♢</span>
+                    Drama
+                </button>
+
+                <button onclick="filtrarCategoria('classicos')" class="categoria">
+                    <span>♜</span>
+                    Clássicos
+                </button>
+
+                <button onclick="filtrarCategoria('poesia')" class="categoria">
+                    <span>✒</span>
+                    Poesia
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= DESTAQUES ================= -->
+
+        <section class="secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Livros em Destaque</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="livros-destaque">
+
+
+                <!-- LIVRO 1 -->
+
+                <article class="livro destaque" data-categoria="drama">
+
+                    <div class="capa">
+
+                        <img
+                            src="imagem/Abiblioteca.png"
+                            alt="A Biblioteca da Meia-Noite"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            A Biblioteca da Meia-Noite
+                        </h3>
+
+                        <p class="autor">
+                            Matt Haig
+                        </p>
+
+                        <span class="categoria-livro">
+                            Ficção / Drama
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Entre infinitas possibilidades,
+                            uma biblioteca guarda todas as
+                            vidas que poderiam ter sido.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LIVRO 2 -->
+
+                <article class="livro destaque" data-categoria="fantasia">
+
+                    <div class="capa">
+
+                        <img
+                            src="imagem/otrono.png"
+                            alt="Trono de Sombras"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            Trono de Sombras
+                        </h3>
+
+                        <p class="autor">
+                            Sarah J. Maas
+                        </p>
+
+                        <span class="categoria-livro">
+                            Fantasia / Aventura
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Um reino dividido, uma princesa
+                            perdida e um inimigo que ameaça
+                            mudar tudo.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LIVRO 3 -->
+
+                <article class="livro destaque" data-categoria="misterio">
+
+                    <div class="capa">
+
+                        <img
+                            src="imagem/casa.png"
+                            alt="A Casa entre Neblinas"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            A Casa entre Neblinas
+                        </h3>
+
+                        <p class="autor">
+                            Maya Lohan
+                        </p>
+
+                        <span class="categoria-livro">
+                            Mistério / Suspense
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Nem tudo que está perdido
+                            quer ser encontrado.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LIVRO 4 -->
+
+                <article class="livro destaque" data-categoria="terror">
+
+                    <div class="capa">
+
+                        <img
+                            src="imagem/susurro.png"
+                            alt="Sussurros da Noite"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            Sussurros da Noite
+                        </h3>
+
+                        <p class="autor">
+                            Edgar Allen Poe
+                        </p>
+
+                        <span class="categoria-livro">
+                            Terror / Clássico
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Histórias que arrepiam,
+                            pensamentos que perturbam
+                            e sombras que permanecem.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LIVRO 5 -->
+
+                <article class="livro destaque" data-categoria="ficcao">
+
+                    <div class="capa">
+
+                        <img
+                            src="img/livro5.jpg"
+                            alt="O Último Horizonte"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            O Último Horizonte
+                        </h3>
+
+                        <p class="autor">
+                            Arthur C. Clarke
+                        </p>
+
+                        <span class="categoria-livro">
+                            Ficção Científica
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Em um universo infinito,
+                            a humanidade busca seu
+                            próximo passo.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- LIVRO 6 -->
+
+                <article class="livro destaque" data-categoria="romance">
+
+                    <div class="capa">
+
+                        <img
+                            src="img/livro6.jpg"
+                            alt="Orgulho e Preconceito"
+                        >
+
+                        <button class="favorito">
+                            ♡
+                        </button>
+
+                    </div>
+
+                    <div class="livro-info">
+
+                        <h3>
+                            Orgulho e Preconceito
+                        </h3>
+
+                        <p class="autor">
+                            Jane Austen
+                        </p>
+
+                        <span class="categoria-livro">
+                            Clássico / Romance
+                        </span>
+
+                        <div class="avaliacao">
+                            ★★★★★
+                        </div>
+
+                        <p class="descricao-livro">
+                            Amor, orgulho e escolhas
+                            que atravessam o tempo.
+                        </p>
+
+                        <a href="#" class="btn-livro">
+                            Ver detalhes
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= CATÁLOGO ================= -->
+
+        <section class="secao catalogo-secao">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>Todos os livros</h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="filtros">
+
+                <div class="ordenar">
+
+                    <label for="ordenacao">
+                        Ordenar por:
+                    </label>
+
+                    <select id="ordenacao">
+
+                        <option>Mais populares</option>
+
+                        <option>Mais recentes</option>
+
+                        <option>Melhor avaliados</option>
+
+                        <option>A - Z</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="filtros-genero">
+
+                    <button class="filtro ativo">
+                        Todos
+                    </button>
+
+                    <button class="filtro">
+                        Romance
+                    </button>
+
+                    <button class="filtro">
+                        Fantasia
+                    </button>
+
+                    <button class="filtro">
+                        Mistério
+                    </button>
+
+                    <button class="filtro">
+                        Terror
+                    </button>
+
+                    <button class="filtro">
+                        Clássicos
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="catalogo">
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro7.jpg" alt="O Nome do Vento">
+
+                    <div>
+
+                        <h3>
+                            O Nome do Vento
+                        </h3>
+
+                        <p>
+                            Patrick Rothfuss
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Fantasia</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro8.jpg" alt="Coração de Tinta">
+
+                    <div>
+
+                        <h3>
+                            Coração de Tinta
+                        </h3>
+
+                        <p>
+                            Cornelia Funke
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Fantasia</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro9.jpg" alt="O Morro dos Ventos Uivantes">
+
+                    <div>
+
+                        <h3>
+                            O Morro dos Ventos Uivantes
+                        </h3>
+
+                        <p>
+                            Emily Brontë
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Clássico</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro10.jpg" alt="1984">
+
+                    <div>
+
+                        <h3>
+                            1984
+                        </h3>
+
+                        <p>
+                            George Orwell
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Ficção Científica</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro11.jpg" alt="Duna">
+
+                    <div>
+
+                        <h3>
+                            Duna
+                        </h3>
+
+                        <p>
+                            Frank Herbert
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Ficção Científica</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="livro-mini">
+
+                    <img src="img/livro12.jpg" alt="Dom Quixote">
+
+                    <div>
+
+                        <h3>
+                            Dom Quixote
+                        </h3>
+
+                        <p>
+                            Miguel de Cervantes
+                        </p>
+
+                        <span>★★★★★</span>
+
+                        <small>Clássico</small>
+
+                        <div>
+                            <button>LER AGORA</button>
+                            <button>♡</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SURPRESA ================= -->
+
+        <section class="surpresa">
+
+            <div class="livro-magico">
+
+                <span>✦</span>
+
+                📖
+
+            </div>
+
+            <div>
+
+                <h2>
+                    Não sabe o que ler?
+                </h2>
+
+                <p>
+                    Deixe a Biblioteca da Meia-Noite
+                    escolher uma história para você.
+                </p>
+
+            </div>
+
+            <button onclick="livroSurpresa()">
+                🎁 ME SURPREENDA
+            </button>
+
+        </section>
+
+
+
+        <!-- ================= LEITURAS NOTURNAS ================= -->
+
+        <section class="leituras">
+
+            <div class="leituras-imagem"></div>
+
+            <div class="leituras-conteudo">
+
+                <div class="titulo-secao">
+
+                    <span>✦</span>
+
+                    <h2>Leituras para depois da meia-noite</h2>
+
+                    <span>✦</span>
+
+                </div>
+
+
+                <div class="tipos-leitura">
+
+                    <div>
+                        <span>◷</span>
+                        <p>Para uma madrugada longa</p>
+                    </div>
+
+                    <div>
+                        <span>☔</span>
+                        <p>Para ler com chuva</p>
+                    </div>
+
+                    <div>
+                        <span>☕</span>
+                        <p>Para tomar café</p>
+                    </div>
+
+                    <div>
+                        <span>♧</span>
+                        <p>Para histórias assustadoras</p>
+                    </div>
+
+                    <div>
+                        <span>◉</span>
+                        <p>Para se perder em outro mundo</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- GATO -->
+
+            <div class="gato">
+
+                <img
+                    src="img/gato.png"
+                    alt="Gato preto"
+                >
+
+                <div class="fala">
+
+                    <p>
+                        Hmm... encontrei um livro
+                        perfeito para você.
+                    </p>
+
+                    <button onclick="livroSurpresa()">
+                        DESCOBRIR
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span>☾</span>
+
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
+
+        </div>
+
+
+        <div class="footer-text">
+
+            <p>
+                Um lugar onde histórias encontram pessoas
+                e cafés acompanham grandes momentos.
+            </p>
+
+            <div class="social">
+                Instagram • Facebook • Twitter • YouTube
+            </div>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>NAVEGAR</h4>
+
+            <a href="index.html">Início</a>
+            <a href="biblioteca.html">Biblioteca</a>
+            <a href="cafeteria.html">Cafeteria</a>
+            <a href="eventos.html">Eventos</a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>INSTITUCIONAL</h4>
+
+            <a href="#">Sobre nós</a>
+            <a href="#">Contato</a>
+            <a href="#">Privacidade</a>
+            <a href="#">Termos de uso</a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>AJUDA</h4>
+
+            <a href="#">Perguntas frequentes</a>
+            <a href="#">Suporte</a>
+            <a href="#">Guia de leitura</a>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        Onde cada página ilumina a noite
+        e cada café aquece a alma. ☾
+
+    </div>
+
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        /* PESQUISA */
+
+        function pesquisarLivros() {
+
+            const pesquisa =
+                document.getElementById("pesquisa")
+                    .value
+                    .toLowerCase()
+                    .trim();
+
+            const livros =
+                document.querySelectorAll(".livro");
+
+            livros.forEach(livro => {
+
+                const texto =
+                    livro.innerText.toLowerCase();
+
+                if (
+                    pesquisa === "" ||
+                    texto.includes(pesquisa)
+                ) {
+
+                    livro.style.display = "block";
+
+                } else {
+
+                    livro.style.display = "none";
+
+                }
+
+            });
+
+        }
+
+
+        /* FILTRO DE CATEGORIA */
+
+        function filtrarCategoria(categoria) {
+
+            const livros =
+                document.querySelectorAll(".livro");
+
+            const botoes =
+                document.querySelectorAll(".categoria");
+
+            botoes.forEach(botao => {
+                botao.classList.remove("ativa");
+            });
+
+            event.currentTarget.classList.add("ativa");
+
+
+            livros.forEach(livro => {
+
+                const categoriaLivro =
+                    livro.dataset.categoria;
+
+                if (
+                    categoria === "todos" ||
+                    categoriaLivro === categoria
+                ) {
+
+                    livro.style.display = "block";
+
+                } else {
+
+                    livro.style.display = "none";
+
+                }
+
+            });
+
+        }
+
+
+        /* LIVRO SURPRESA */
+
+        function livroSurpresa() {
+
+            const livros = [
+
+                "O Nome do Vento",
+
+                "A Biblioteca da Meia-Noite",
+
+                "Duna",
+
+                "Coração de Tinta",
+
+                "O Morro dos Ventos Uivantes",
+
+                "Orgulho e Preconceito"
+
+            ];
+
+            const aleatorio =
+                livros[
+                    Math.floor(
+                        Math.random() * livros.length
+                    )
+                ];
+
+            alert(
+                "☾ A Biblioteca escolheu para você:\n\n" +
+                aleatorio
+            );
+
+        }
+
+
+        /* FAVORITOS */
+
+        const favoritos =
+            document.querySelectorAll(".favorito");
+
+        favoritos.forEach(botao => {
+
+            botao.addEventListener("click", function () {
+
+                this.classList.toggle("favoritado");
+
+                if (
+                    this.classList.contains("favoritado")
+                ) {
+
+                    this.innerHTML = "♥";
+
+                } else {
+
+                    this.innerHTML = "♡";
+
+                }
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
