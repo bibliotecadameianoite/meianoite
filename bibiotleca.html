@@ -10,7 +10,9 @@
     <link rel="stylesheet" href="bibiotleca.css">
 
     <!-- Fontes -->
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
@@ -39,7 +41,7 @@
 
             <a href="index.html">Início</a>
 
-            <a href="bibiotleca.html" class="ativo">
+            <a href="biblioteca.html" class="ativo">
                 Biblioteca
             </a>
 
@@ -60,7 +62,7 @@
 
         <div class="acoes">
 
-            <button title="Pesquisar">⌕</button>
+            <button title="Pesquisar" onclick="focarPesquisa()">⌕</button>
 
             <button title="Perfil">♙</button>
 
@@ -113,6 +115,7 @@
                         type="text"
                         id="pesquisa"
                         placeholder="Pesquisar por título, autor ou gênero..."
+                        autocomplete="off"
                     >
 
                     <button onclick="pesquisarLivros()">
@@ -144,47 +147,65 @@
 
             <div class="categorias">
 
-                <button onclick="filtrarCategoria('todos')" class="categoria ativa">
+                <button
+                    onclick="filtrarCategoria('todos')"
+                    class="categoria ativa">
                     <span>♡</span>
                     Todos
                 </button>
 
-                <button onclick="filtrarCategoria('romance')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('romance')"
+                    class="categoria">
                     <span>♡</span>
                     Romance
                 </button>
 
-                <button onclick="filtrarCategoria('fantasia')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('fantasia')"
+                    class="categoria">
                     <span>♙</span>
                     Fantasia
                 </button>
 
-                <button onclick="filtrarCategoria('misterio')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('misterio')"
+                    class="categoria">
                     <span>⌕</span>
                     Mistério
                 </button>
 
-                <button onclick="filtrarCategoria('terror')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('terror')"
+                    class="categoria">
                     <span>♙</span>
                     Terror
                 </button>
 
-                <button onclick="filtrarCategoria('ficcao')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('ficcao')"
+                    class="categoria">
                     <span>◉</span>
                     Ficção
                 </button>
 
-                <button onclick="filtrarCategoria('drama')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('drama')"
+                    class="categoria">
                     <span>♢</span>
                     Drama
                 </button>
 
-                <button onclick="filtrarCategoria('classicos')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('classicos')"
+                    class="categoria">
                     <span>♜</span>
                     Clássicos
                 </button>
 
-                <button onclick="filtrarCategoria('poesia')" class="categoria">
+                <button
+                    onclick="filtrarCategoria('poesia')"
+                    class="categoria">
                     <span>✒</span>
                     Poesia
                 </button>
@@ -215,16 +236,22 @@
 
                 <!-- LIVRO 1 -->
 
-                <article class="livro destaque" data-categoria="drama">
+                <article
+                    class="livro destaque"
+                    data-categoria="drama ficcao"
+                    data-titulo="A Biblioteca da Meia-Noite"
+                    data-autor="Matt Haig">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/nqCyKVX2/Abiblioteca.png"
-                            alt="A Biblioteca da Meia-Noite"
+                            alt="Capa do livro A Biblioteca da Meia-Noite"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -254,7 +281,9 @@
                             vidas que poderiam ter sido.
                         </p>
 
-                        <a href="#" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=biblioteca"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -263,18 +292,25 @@
                 </article>
 
 
+
                 <!-- LIVRO 2 -->
 
-                <article class="livro destaque" data-categoria="fantasia">
+                <article
+                    class="livro destaque"
+                    data-categoria="fantasia"
+                    data-titulo="Trono de Sombras"
+                    data-autor="Sarah J. Maas">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/s9zCnP4c/Chat-GPT-Image-25-de-ago-de-2026-10-14-16.png"
-                            alt="Trono de Sombras"
+                            alt="Capa do livro Trono de Sombras"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -304,7 +340,9 @@
                             mudar tudo.
                         </p>
 
-                        <a href="verlivros.html" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=trono"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -313,18 +351,25 @@
                 </article>
 
 
+
                 <!-- LIVRO 3 -->
 
-                <article class="livro destaque" data-categoria="misterio">
+                <article
+                    class="livro destaque"
+                    data-categoria="misterio"
+                    data-titulo="A Casa entre Neblinas"
+                    data-autor="Maya Lohan">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/FqgBbzh5/Chat-GPT-Image-25-de-ago-de-2026-10-11-51.png"
-                            alt="A Casa entre Neblinas"
+                            alt="Capa do livro A Casa entre Neblinas"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -353,7 +398,9 @@
                             quer ser encontrado.
                         </p>
 
-                        <a href="verlivros.html" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=casa"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -362,18 +409,25 @@
                 </article>
 
 
+
                 <!-- LIVRO 4 -->
 
-                <article class="livro destaque" data-categoria="terror">
+                <article
+                    class="livro destaque"
+                    data-categoria="terror classicos"
+                    data-titulo="Sussurros da Noite"
+                    data-autor="Edgar Allan Poe">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/s9zCnP4c/Chat-GPT-Image-25-de-ago-de-2026-10-14-16.png"
-                            alt="Sussurros da Noite"
+                            alt="Capa do livro Sussurros da Noite"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -386,7 +440,7 @@
                         </h3>
 
                         <p class="autor">
-                            Edgar Allen Poe
+                            Edgar Allan Poe
                         </p>
 
                         <span class="categoria-livro">
@@ -403,7 +457,9 @@
                             e sombras que permanecem.
                         </p>
 
-                        <a href="verlivros.html" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=sussurros"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -412,18 +468,25 @@
                 </article>
 
 
+
                 <!-- LIVRO 5 -->
 
-                <article class="livro destaque" data-categoria="ficcao">
+                <article
+                    class="livro destaque"
+                    data-categoria="ficcao"
+                    data-titulo="O Último Horizonte"
+                    data-autor="Arthur C. Clarke">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/4Rz99syV/Chat-GPT-Image-20-de-ago-de-2026-09-17-10.png"
-                            alt="O Último Horizonte"
+                            alt="Capa do livro O Último Horizonte"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -453,7 +516,9 @@
                             próximo passo.
                         </p>
 
-                        <a href="verlivros.html" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=horizonte"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -462,18 +527,25 @@
                 </article>
 
 
+
                 <!-- LIVRO 6 -->
 
-                <article class="livro destaque" data-categoria="romance">
+                <article
+                    class="livro destaque"
+                    data-categoria="romance classicos"
+                    data-titulo="Orgulho e Preconceito"
+                    data-autor="Jane Austen">
 
                     <div class="capa">
 
                         <img
                             src="https://i.ibb.co/Hfw0FJcp/12-livros-de-romance-de-poca-para-se-emocionar.jpg"
-                            alt="Orgulho e Preconceito"
+                            alt="Capa do livro Orgulho e Preconceito"
                         >
 
-                        <button class="favorito">
+                        <button
+                            class="favorito"
+                            title="Adicionar aos favoritos">
                             ♡
                         </button>
 
@@ -502,7 +574,9 @@
                             que atravessam o tempo.
                         </p>
 
-                        <a href="verlivros.html" class="btn-livro">
+                        <a
+                            href="verlivros.html?livro=orgulho"
+                            class="btn-livro">
                             Ver detalhes
                         </a>
 
@@ -531,6 +605,14 @@
             </div>
 
 
+            <!-- RESULTADO DA PESQUISA -->
+
+            <p
+                id="resultado-pesquisa"
+                class="resultado-pesquisa">
+            </p>
+
+
             <div class="filtros">
 
                 <div class="ordenar">
@@ -541,13 +623,21 @@
 
                     <select id="ordenacao">
 
-                        <option>Mais populares</option>
+                        <option value="popular">
+                            Mais populares
+                        </option>
 
-                        <option>Mais recentes</option>
+                        <option value="recentes">
+                            Mais recentes
+                        </option>
 
-                        <option>Melhor avaliados</option>
+                        <option value="avaliados">
+                            Melhor avaliados
+                        </option>
 
-                        <option>A - Z</option>
+                        <option value="az">
+                            A - Z
+                        </option>
 
                     </select>
 
@@ -556,27 +646,39 @@
 
                 <div class="filtros-genero">
 
-                    <button class="filtro ativo">
+                    <button
+                        class="filtro ativo"
+                        data-filtro="todos">
                         Todos
                     </button>
 
-                    <button class="filtro">
+                    <button
+                        class="filtro"
+                        data-filtro="romance">
                         Romance
                     </button>
 
-                    <button class="filtro">
+                    <button
+                        class="filtro"
+                        data-filtro="fantasia">
                         Fantasia
                     </button>
 
-                    <button class="filtro">
+                    <button
+                        class="filtro"
+                        data-filtro="misterio">
                         Mistério
                     </button>
 
-                    <button class="filtro">
+                    <button
+                        class="filtro"
+                        data-filtro="terror">
                         Terror
                     </button>
 
-                    <button class="filtro">
+                    <button
+                        class="filtro"
+                        data-filtro="classicos">
                         Clássicos
                     </button>
 
@@ -585,12 +687,21 @@
             </div>
 
 
+
             <div class="catalogo">
 
 
-                <article class="livro-mini">
+                <!-- O NOME DO VENTO -->
 
-                    <img src="https://i.ibb.co/C54XQG3Y/The-Name-of-the-Wind.jpg" alt="O Nome do Vento">
+                <article
+                    class="livro-mini"
+                    data-categoria="fantasia"
+                    data-titulo="O Nome do Vento"
+                    data-autor="Patrick Rothfuss">
+
+                    <img
+                        src="https://i.ibb.co/C54XQG3Y/The-Name-of-the-Wind.jpg"
+                        alt="Capa de O Nome do Vento">
 
                     <div>
 
@@ -604,11 +715,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Fantasia</small>
+                        <small>
+                            Fantasia
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('vento')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -616,9 +739,18 @@
                 </article>
 
 
-                <article class="livro-mini">
 
-                    <img src="https://i.ibb.co/Y7QHFDhY/Chat-GPT-Image-20-de-ago-de-2026-09-39-18.png" alt="Coração de Tinta">
+                <!-- CORAÇÃO DE TINTA -->
+
+                <article
+                    class="livro-mini"
+                    data-categoria="fantasia"
+                    data-titulo="Coração de Tinta"
+                    data-autor="Cornelia Funke">
+
+                    <img
+                        src="https://i.ibb.co/Y7QHFDhY/Chat-GPT-Image-20-de-ago-de-2026-09-39-18.png"
+                        alt="Capa de Coração de Tinta">
 
                     <div>
 
@@ -632,11 +764,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Fantasia</small>
+                        <small>
+                            Fantasia
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('coracao')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -644,9 +788,18 @@
                 </article>
 
 
-                <article class="livro-mini">
 
-                    <img src="https://i.ibb.co/LD5HbW6C/O-morro-dos-ventos-uivantes.jpg" alt="O Morro dos Ventos Uivantes">
+                <!-- O MORRO DOS VENTOS UIVANTES -->
+
+                <article
+                    class="livro-mini"
+                    data-categoria="classicos romance"
+                    data-titulo="O Morro dos Ventos Uivantes"
+                    data-autor="Emily Brontë">
+
+                    <img
+                        src="https://i.ibb.co/LD5HbW6C/O-morro-dos-ventos-uivantes.jpg"
+                        alt="Capa de O Morro dos Ventos Uivantes">
 
                     <div>
 
@@ -660,11 +813,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Clássico</small>
+                        <small>
+                            Clássico
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('morro')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -672,9 +837,18 @@
                 </article>
 
 
-                <article class="livro-mini">
 
-                    <img src="https://i.ibb.co/gZqdsY3j/download-6.jpg" alt="1984">
+                <!-- 1984 -->
+
+                <article
+                    class="livro-mini"
+                    data-categoria="ficcao"
+                    data-titulo="1984"
+                    data-autor="George Orwell">
+
+                    <img
+                        src="https://i.ibb.co/gZqdsY3j/download-6.jpg"
+                        alt="Capa do livro 1984">
 
                     <div>
 
@@ -688,11 +862,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Ficção Científica</small>
+                        <small>
+                            Ficção
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('1984')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -700,9 +886,18 @@
                 </article>
 
 
-                <article class="livro-mini">
 
-                    <img src="https://i.ibb.co/FqynL1r8/6-livros-que-viraram-filme-s-porque-ningu-m.jpg" alt="Duna">
+                <!-- DUNA -->
+
+                <article
+                    class="livro-mini"
+                    data-categoria="ficcao"
+                    data-titulo="Duna"
+                    data-autor="Frank Herbert">
+
+                    <img
+                        src="https://i.ibb.co/FqynL1r8/6-livros-que-viraram-filme-s-porque-ningu-m.jpg"
+                        alt="Capa do livro Duna">
 
                     <div>
 
@@ -716,11 +911,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Ficção Científica</small>
+                        <small>
+                            Ficção Científica
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('duna')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -728,9 +935,18 @@
                 </article>
 
 
-                <article class="livro-mini">
 
-                    <img src="https://i.ibb.co/fV4DYGyd/Dom-Quixote-de-La-Mancha.jpg" alt="Dom Quixote">
+                <!-- DOM QUIXOTE -->
+
+                <article
+                    class="livro-mini"
+                    data-categoria="classicos"
+                    data-titulo="Dom Quixote"
+                    data-autor="Miguel de Cervantes">
+
+                    <img
+                        src="https://i.ibb.co/fV4DYGyd/Dom-Quixote-de-La-Mancha.jpg"
+                        alt="Capa de Dom Quixote">
 
                     <div>
 
@@ -744,11 +960,23 @@
 
                         <span>★★★★★</span>
 
-                        <small>Clássico</small>
+                        <small>
+                            Clássico
+                        </small>
 
                         <div>
-                            <button>LER AGORA</button>
-                            <button>♡</button>
+
+                            <button
+                                onclick="abrirLivro('domquixote')">
+                                LER AGORA
+                            </button>
+
+                            <button
+                                class="favorito-mini"
+                                title="Favoritar">
+                                ♡
+                            </button>
+
                         </div>
 
                     </div>
@@ -806,7 +1034,9 @@
 
                     <span>✦</span>
 
-                    <h2>Leituras para depois da meia-noite</h2>
+                    <h2>
+                        Leituras para depois da meia-noite
+                    </h2>
 
                     <span>✦</span>
 
@@ -817,27 +1047,37 @@
 
                     <div>
                         <span>◷</span>
-                        <p>Para uma madrugada longa</p>
+                        <p>
+                            Para uma madrugada longa
+                        </p>
                     </div>
 
                     <div>
                         <span>☔</span>
-                        <p>Para ler com chuva</p>
+                        <p>
+                            Para ler com chuva
+                        </p>
                     </div>
 
                     <div>
                         <span>☕</span>
-                        <p>Para tomar café</p>
+                        <p>
+                            Para tomar café
+                        </p>
                     </div>
 
                     <div>
                         <span>♧</span>
-                        <p>Para histórias assustadoras</p>
+                        <p>
+                            Para histórias assustadoras
+                        </p>
                     </div>
 
                     <div>
                         <span>◉</span>
-                        <p>Para se perder em outro mundo</p>
+                        <p>
+                            Para se perder em outro mundo
+                        </p>
                     </div>
 
                 </div>
@@ -851,8 +1091,7 @@
 
                 <img
                     src="https://i.ibb.co/nMYh8H0D/download-7.jpg"
-                    alt="Gato preto"
-                >
+                    alt="Gato preto">
 
                 <div class="fala">
 
@@ -913,9 +1152,35 @@
             <a href="biblioteca.html">Biblioteca</a>
             <a href="cafeteria.html">Cafeteria</a>
             <a href="eventos.html">Eventos</a>
+            <a href="comunidade.html">Comunidade</a>
 
         </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>INSTITUCIONAL</h4>
+
+            <a href="sobre.html">Sobre nós</a>
+            <a href="contato.html">Contato</a>
+            <a href="perguntas.html">Perguntas frequentes</a>
+            <a href="privasidade,html">Privacidade</a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>AJUDA</h4>
+
+            <a href="perguntas.html">Perguntas frequentes</a>
+            <a href="contato.html">Suporte</a>
+            <a href="guiadeleitura.html">Guia de leitura</a>
+
+        </div>
+
     </footer>
+
 
 
     <div class="copyright">
@@ -925,6 +1190,10 @@
 
     </div>
 
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="biblioteca.js"></script>
 
 </body>
 
