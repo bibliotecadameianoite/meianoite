@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tour Virtual | Biblioteca da Meia-Noite</title>
+
+    <link rel="stylesheet" href="tur.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ESTRELAS -->
+
+    <div class="stars"></div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+
+            <span class="lua">☾</span>
+
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
+
+        </a>
+
+
+        <nav class="menu">
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="bibiotleca.html">
+                Biblioteca
+            </a>
+
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
+
+            <a href="eventos.html">
+                Eventos
+            </a>
+
+            <a href="comunidade.html">
+                Comunidade
+            </a>
+
+            <a href="fazertur.html" class="ativo">
+                Tour
+            </a>
+
+        </nav>
+
+
+        <div class="acoes">
+
+            <button title="Pesquisar">⌕</button>
+
+            <button title="Perfil">♙</button>
+
+            <button title="Notificações">♧</button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section class="tour-hero">
+
+            <div class="tour-overlay"></div>
+
+            <div class="tour-conteudo">
+
+                <span class="mini-titulo">
+                    ✦ TOUR VIRTUAL ✦
+                </span>
+
+                <h1>
+                    Entre na
+                    <span>Biblioteca da Meia-Noite</span>
+                </h1>
+
+                <p>
+                    Caminhe pelos corredores, descubra lugares
+                    escondidos e encontre seu cantinho favorito.
+                </p>
+
+                <a href="#ambientes" class="botao">
+                    ✦ COMEÇAR O TOUR
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= INTRODUÇÃO ================= -->
+
+        <section class="introducao">
+
+            <span>☾</span>
+
+            <h2>
+                Uma biblioteca para explorar sem pressa.
+            </h2>
+
+            <p>
+                Feche os olhos por um instante e imagine:
+                uma noite tranquila, o som da chuva do lado de fora,
+                livros por todos os lados e o aroma de café recém-preparado.
+            </p>
+
+            <p>
+                Agora abra os olhos.
+                Você está aqui.
+            </p>
+
+        </section>
+
+
+
+        <!-- ================= AMBIENTES ================= -->
+
+        <section class="ambientes" id="ambientes">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <div>
+
+                    <small>
+                        EXPLORE A BIBLIOTECA
+                    </small>
+
+                    <h2>
+                        Escolha um ambiente
+                    </h2>
+
+                </div>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="ambientes-grid">
+
+
+                <!-- ENTRADA -->
+
+                <article class="ambiente entrada">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>01</span>
+
+                        <h3>
+                            A Entrada
+                        </h3>
+
+                        <p>
+                            O primeiro encontro com a Biblioteca
+                            da Meia-Noite.
+                        </p>
+
+                        <button onclick="abrirAmbiente('entrada')">
+                            ENTRAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- BIBLIOTECA -->
+
+                <article class="ambiente biblioteca">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>02</span>
+
+                        <h3>
+                            Salão dos Livros
+                        </h3>
+
+                        <p>
+                            Estantes intermináveis guardam
+                            histórias esperando para serem descobertas.
+                        </p>
+
+                        <button onclick="abrirAmbiente('biblioteca')">
+                            EXPLORAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CAFETERIA -->
+
+                <article class="ambiente cafe">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>03</span>
+
+                        <h3>
+                            Cafeteria
+                        </h3>
+
+                        <p>
+                            O aroma de café se mistura ao cheiro
+                            das páginas dos livros.
+                        </p>
+
+                        <button onclick="abrirAmbiente('cafe')">
+                            VISITAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- LAREIRA -->
+
+                <article class="ambiente lareira">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>04</span>
+
+                        <h3>
+                            Cantinho da Lareira
+                        </h3>
+
+                        <p>
+                            Um lugar confortável para ler,
+                            conversar ou simplesmente descansar.
+                        </p>
+
+                        <button onclick="abrirAmbiente('lareira')">
+                            SENTAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- CHUVA -->
+
+                <article class="ambiente chuva">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>05</span>
+
+                        <h3>
+                            Janela da Chuva
+                        </h3>
+
+                        <p>
+                            Leia enquanto a chuva cai
+                            lentamente do lado de fora.
+                        </p>
+
+                        <button onclick="abrirAmbiente('chuva')">
+                            OBSERVAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- JARDIM -->
+
+                <article class="ambiente jardim">
+
+                    <div class="ambiente-imagem"></div>
+
+                    <div class="ambiente-info">
+
+                        <span>06</span>
+
+                        <h3>
+                            Jardim Noturno
+                        </h3>
+
+                        <p>
+                            Um pequeno jardim iluminado pela lua
+                            escondido dentro da biblioteca.
+                        </p>
+
+                        <button onclick="abrirAmbiente('jardim')">
+                            EXPLORAR
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= EXPERIÊNCIA ================= -->
+
+        <section class="experiencia">
+
+            <div class="experiencia-conteudo">
+
+                <span class="mini-titulo">
+                    ☾ SUA EXPERIÊNCIA
+                </span>
+
+                <h2>
+                    Escolha como deseja passar a noite.
+                </h2>
+
+                <p>
+                    Quer ler tranquilamente?
+                    Tomar um café?
+                    Escutar a chuva?
+                    Ou simplesmente observar a noite?
+                </p>
+
+
+                <div class="experiencia-opcoes">
+
+                    <button onclick="escolherExperiencia('leitura')">
+                        📖
+                        <span>Leitura</span>
+                    </button>
+
+                    <button onclick="escolherExperiencia('cafe')">
+                        ☕
+                        <span>Café</span>
+                    </button>
+
+                    <button onclick="escolherExperiencia('chuva')">
+                        ☔
+                        <span>Chuva</span>
+                    </button>
+
+                    <button onclick="escolherExperiencia('lareira')">
+                        🔥
+                        <span>Lareira</span>
+                    </button>
+
+                    <button onclick="escolherExperiencia('musica')">
+                        ♫
+                        <span>Música</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= MAPA ================= -->
+
+        <section class="mapa">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <div>
+
+                    <small>
+                        MAPA DA BIBLIOTECA
+                    </small>
+
+                    <h2>
+                        Onde você quer ir?
+                    </h2>
+
+                </div>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="mapa-conteudo">
+
+                <div class="mapa-imagem">
+
+                    <div class="ponto ponto1"
+                        onclick="abrirAmbiente('entrada')">
+                        01
+                    </div>
+
+                    <div class="ponto ponto2"
+                        onclick="abrirAmbiente('biblioteca')">
+                        02
+                    </div>
+
+                    <div class="ponto ponto3"
+                        onclick="abrirAmbiente('cafe')">
+                        03
+                    </div>
+
+                    <div class="ponto ponto4"
+                        onclick="abrirAmbiente('lareira')">
+                        04
+                    </div>
+
+                    <div class="ponto ponto5"
+                        onclick="abrirAmbiente('chuva')">
+                        05
+                    </div>
+
+                    <div class="ponto ponto6"
+                        onclick="abrirAmbiente('jardim')">
+                        06
+                    </div>
+
+                </div>
+
+
+                <div class="legenda">
+
+                    <div>
+                        <span>01</span>
+                        Entrada
+                    </div>
+
+                    <div>
+                        <span>02</span>
+                        Salão dos Livros
+                    </div>
+
+                    <div>
+                        <span>03</span>
+                        Cafeteria
+                    </div>
+
+                    <div>
+                        <span>04</span>
+                        Lareira
+                    </div>
+
+                    <div>
+                        <span>05</span>
+                        Janela da Chuva
+                    </div>
+
+                    <div>
+                        <span>06</span>
+                        Jardim Noturno
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FINAL ================= -->
+
+        <section class="final-tour">
+
+            <div>
+
+                <span>
+                    ☾
+                </span>
+
+                <h2>
+                    A noite ainda está começando.
+                </h2>
+
+                <p>
+                    Escolha um livro, peça seu café
+                    e fique até a última página.
+                </p>
+
+
+                <div class="final-botoes">
+
+                    <a href="bibiotleca.html">
+                        📖 EXPLORAR LIVROS
+                    </a>
+
+                    <a href="cafeteria.html">
+                        ☕ VER CAFETERIA
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= MODAL ================= -->
+
+    <div class="modal" id="modalAmbiente">
+
+        <div class="modal-conteudo">
+
+            <button class="fechar" onclick="fecharAmbiente()">
+                ×
+            </button>
+
+            <span id="modalIcone">
+                ☾
+            </span>
+
+            <h2 id="modalTitulo">
+                Biblioteca da Meia-Noite
+            </h2>
+
+            <p id="modalTexto">
+                Bem-vindo.
+            </p>
+
+            <button
+                class="modal-botao"
+                onclick="fecharAmbiente()">
+
+                CONTINUAR EXPLORANDO
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span>☾</span>
+
+            <div>
+
+                <strong>
+                    BIBLIOTECA
+                </strong>
+
+                <small>
+                    DA MEIA-NOITE
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-text">
+
+            <p>
+                Um lugar onde histórias encontram pessoas
+                e cafés acompanham grandes momentos.
+            </p>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>NAVEGAR</h4>
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="bibiotleca.html">
+                Biblioteca
+            </a>
+
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
+
+            <a href="eventos.html">
+                Eventos
+            </a>
+
+            <a href="comunidade.html">
+                Comunidade
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        Onde cada página ilumina a noite
+        e cada café aquece a alma. ☾
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="tur.js"></script>
+
+</body>
+
+</html>
