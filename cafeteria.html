@@ -2,966 +2,1062 @@
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Cafeteria | Biblioteca da Meia-Noite</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="afeteria.css">
+    <link rel="stylesheet" href="cafeteria.css">
 
     <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
-
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Libre+Baskerville:wght@400;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
 </head>
-
 
 <body>
 
+    <!-- =========================================
+         CABEÇALHO
+    ========================================= -->
 
-<!-- =========================================
-     CABEÇALHO
-========================================= -->
+    <header class="cabecalho">
 
-<header class="cabecalho">
+        <a href="index.html" class="logo">
 
-    <a href="index.html" class="logo">
+            <span class="lua">☾</span>
 
-        <span class="lua">☾</span>
+            <div>
+                <strong>BIBLIOTECA</strong>
+                <small>DA MEIA-NOITE</small>
+            </div>
 
-        <div>
-
-            <strong>BIBLIOTECA</strong>
-
-            <small>DA MEIA-NOITE</small>
-
-        </div>
-
-    </a>
-
-
-    <nav class="menu">
-
-        <a href="index.html">
-            Início
         </a>
 
-        <a href="bibiotleca.html">
-            Biblioteca
-        </a>
+        <nav class="menu">
 
-        <a href="cafeteria.html" class="ativo">
-            Cafeteria
-        </a>
-
-        <a href="eventos.html">
-            Eventos
-        </a>
-
-        <a href="comunidade.html">
-            Comunidade
-        </a>
-
-    </nav>
-
-
-    <div class="acoes">
-
-        <button title="Pesquisar">
-            ⌕
-        </button>
-
-        <button title="Perfil">
-            ♙
-        </button>
-
-        <button title="Notificações">
-            ♧
-        </button>
-
-    </div>
-
-</header>
-
-
-
-<!-- =========================================
-     HERO
-========================================= -->
-
-<section class="hero">
-
-    <div class="hero-conteudo">
-
-        <span class="subtitulo">
-            ☕ CAFETERIA DA MEIA-NOITE ☾
-        </span>
-
-        <h1>
-            Sabores para acompanhar
-            <span>suas histórias</span>
-        </h1>
-
-        <p>
-
-            Cafés especiais, doces artesanais e
-            pequenos momentos de tranquilidade
-            para acompanhar cada página.
-
-        </p>
-
-
-        <div class="hero-botoes">
-
-            <a href="#cardapio" class="botao principal">
-
-                ☕ VER CARDÁPIO
-
+            <a href="index.html">
+                Início
             </a>
 
-            <a href="#ambiente" class="botao">
-
-                ☾ CONHECER O ESPAÇO
-
+            <a href="bibiotleca.html">
+                Biblioteca
             </a>
 
-        </div>
+            <a href="cafeteria.html" class="ativo">
+                Cafeteria
+            </a>
 
-    </div>
+            <a href="eventos.html">
+                Eventos
+            </a>
 
-</section>
+            <a href="comunidade.html">
+                Comunidade
+            </a>
 
+            <a href="faq.html">
+                FAQ
+            </a>
 
+            <a href="contato.html">
+                Contato
+            </a>
 
-<!-- =========================================
-     FRASE
-========================================= -->
+        </nav>
 
-<section class="introducao">
+        <div class="acoes">
 
-    <div class="linha"></div>
+            <button type="button" title="Pesquisar" onclick="abrirPesquisa()">
+                ⌕
+            </button>
 
-    <span>✦</span>
+            <button type="button" title="Perfil">
+                ♙
+            </button>
 
-    <h2>
-        Uma pausa entre uma página e outra.
-    </h2>
-
-    <p>
-
-        Na Biblioteca da Meia-Noite,
-        cada café foi pensado para tornar
-        sua experiência ainda mais especial.
-
-    </p>
-
-</section>
-
-
-
-<!-- =========================================
-     CARDÁPIO
-========================================= -->
-
-<section class="cardapio" id="cardapio">
-
-    <div class="titulo-secao">
-
-        <span>✦</span>
-
-        <div>
-
-            <small>
-                SABORES DA MEIA-NOITE
-            </small>
-
-            <h2>
-                Nosso Cardápio
-            </h2>
+            <button type="button" title="Notificações">
+                ♧
+            </button>
 
         </div>
 
+    </header>
+
+
+    <!-- =========================================
+         HERO
+    ========================================= -->
+
+    <section class="hero">
+
+        <div class="hero-conteudo">
+
+            <span class="subtitulo">
+                ☕ CAFETERIA DA MEIA-NOITE ☾
+            </span>
+
+            <h1>
+                Sabores para acompanhar
+                <span>suas histórias</span>
+            </h1>
+
+            <p>
+                Cafés especiais, doces artesanais e
+                pequenos momentos de tranquilidade
+                para acompanhar cada página.
+            </p>
+
+            <div class="hero-botoes">
+
+                <a href="#cardapio" class="botao principal">
+                    ☕ VER CARDÁPIO
+                </a>
+
+                <a href="#ambiente" class="botao">
+                    ☾ CONHECER O ESPAÇO
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         FRASE
+    ========================================= -->
+
+    <section class="introducao">
+
+        <div class="linha"></div>
+
         <span>✦</span>
-
-    </div>
-
-
-    <!-- CATEGORIAS -->
-
-    <div class="categorias">
-
-        <button class="categoria ativa">
-            ☕ Cafés
-        </button>
-
-        <button class="categoria">
-            🧊 Bebidas
-        </button>
-
-        <button class="categoria">
-            🍰 Doces
-        </button>
-
-        <button class="categoria">
-            🥪 Salgados
-        </button>
-
-    </div>
-
-
-
-    <!-- PRODUTOS -->
-
-    <div class="produtos">
-
-
-        <!-- CAFÉ 1 -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/DHh84wMt/Chat-GPT-Image-20-de-ago-de-2026-10-30-06.png"
-                    alt="Café da Lua"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    ESPECIAL DA CASA
-                </span>
-
-                <h3>
-                    Café da Lua
-                </h3>
-
-                <p>
-
-                    Espresso cremoso com espuma
-                    de leite e um toque suave
-                    de baunilha.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 12,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- CAFÉ 2 -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/W4j6yPkB/Sun-Moon-Stars-Latte.jpg"
-                    alt="Capuccino Estelar"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    MAIS PEDIDO
-                </span>
-
-                <h3>
-                    Capuccino Estelar
-                </h3>
-
-                <p>
-
-                    Capuccino artesanal,
-                    chocolate, leite vaporizado
-                    e canela.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 14,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- CAFÉ 3 -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/6VB7Br2/Mocha.jpg"
-                    alt="Mocha da Meia-Noite"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    CHOCOLATE
-                </span>
-
-                <h3>
-                    Mocha da Meia-Noite
-                </h3>
-
-                <p>
-
-                    Café espresso com chocolate
-                    cremoso e leite vaporizado.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 15,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- CAFÉ 4 -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/FLgFJ7Kb/440578776078114352.jpg"
-                    alt="Chocolate Lunar"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    SEM CAFÉ
-                </span>
-
-                <h3>
-                    Chocolate Lunar
-                </h3>
-
-                <p>
-
-                    Chocolate quente cremoso
-                    com chantilly e canela.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 13,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- DOCE -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/dJrr4N9k/image.jpg"
-                    alt="Torta da Lua"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    DOCE
-                </span>
-
-                <h3>
-                    Torta da Lua
-                </h3>
-
-                <p>
-
-                    Torta cremosa de chocolate
-                    com cobertura especial.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 18,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- COOKIE -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/677PvtH1/93238654781836680.jpg"
-                    alt="Cookies Noturnos"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    ARTESANAL
-                </span>
-
-                <h3>
-                    Cookies Noturnos
-                </h3>
-
-                <p>
-
-                    Cookies artesanais com
-                    gotas de chocolate.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 9,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- SALGADO -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/BKV50HW8/22729173116986193.jpg"
-                    alt="Sanduíche da Biblioteca"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    SALGADO
-                </span>
-
-                <h3>
-                    Sanduíche da Biblioteca
-                </h3>
-
-                <p>
-
-                    Pão artesanal, queijo,
-                    frango e molho especial.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 19,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-
-
-        <!-- COMBO -->
-
-        <article class="produto">
-
-            <div class="imagem-produto">
-
-                <img
-                    src="https://i.ibb.co/hFgzwd7C/20969954513105666.jpg"
-                    alt="Combo Leitor Noturno"
-                >
-
-                <span class="favorito">
-                    ♡
-                </span>
-
-            </div>
-
-
-            <div class="produto-info">
-
-                <span class="tipo">
-                    COMBO
-                </span>
-
-                <h3>
-                    Combo Leitor Noturno
-                </h3>
-
-                <p>
-
-                    Café da Lua + Cookie
-                    + uma pequena surpresa.
-
-                </p>
-
-                <div class="produto-final">
-
-                    <strong>
-                        R$ 21,90
-                    </strong>
-
-                    <button>
-                        +
-                    </button>
-
-                </div>
-
-            </div>
-
-        </article>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     CANTINHO
-========================================= -->
-
-<section class="cantinho" id="ambiente">
-
-    <div class="cantinho-imagem">
-
-        <img
-            src="img/cantinho.jpg"
-            alt="Cantinho da Biblioteca da Meia-Noite"
-        >
-
-    </div>
-
-
-    <div class="cantinho-texto">
-
-        <span>
-            ☾ UM LUGAR PARA DESACELERAR
-        </span>
 
         <h2>
-            Seu cantinho
-            para ficar até a última página.
+            Uma pausa entre uma página e outra.
         </h2>
 
         <p>
-
-            Escolha um livro, peça seu café favorito
-            e encontre um lugar confortável.
-
-            Aqui, o tempo passa mais devagar.
-
+            Na Biblioteca da Meia-Noite,
+            cada café foi pensado para tornar
+            sua experiência ainda mais especial.
         </p>
 
+    </section>
 
-        <div class="beneficios">
+
+    <!-- =========================================
+         CARDÁPIO
+    ========================================= -->
+
+    <section class="cardapio" id="cardapio">
+
+        <div class="titulo-secao">
+
+            <span>✦</span>
 
             <div>
 
-                <span>☔</span>
+                <small>
+                    SABORES DA MEIA-NOITE
+                </small>
 
-                <p>
-                    Sons de chuva
+                <h2>
+                    Nosso Cardápio
+                </h2>
+
+            </div>
+
+            <span>✦</span>
+
+        </div>
+
+
+        <!-- CATEGORIAS -->
+
+        <div class="categorias">
+
+            <button
+                type="button"
+                class="categoria ativa"
+                data-categoria="todos">
+                ☕ Todos
+            </button>
+
+            <button
+                type="button"
+                class="categoria"
+                data-categoria="cafe">
+                ☕ Cafés
+            </button>
+
+            <button
+                type="button"
+                class="categoria"
+                data-categoria="bebida">
+                🧊 Bebidas
+            </button>
+
+            <button
+                type="button"
+                class="categoria"
+                data-categoria="doce">
+                🍰 Doces
+            </button>
+
+            <button
+                type="button"
+                class="categoria"
+                data-categoria="salgado">
+                🥪 Salgados
+            </button>
+
+            <button
+                type="button"
+                class="categoria"
+                data-categoria="combo">
+                🎁 Combos
+            </button>
+
+        </div>
+
+
+        <!-- =========================================
+             PRODUTOS
+        ========================================= -->
+
+        <div class="produtos">
+
+
+            <!-- CAFÉ 1 -->
+
+            <article class="produto" data-categoria="cafe">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/DHh84wMt/Chat-GPT-Image-20-de-ago-de-2026-10-30-06.png"
+                        alt="Café da Lua">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Café da Lua">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        ESPECIAL DA CASA
+                    </span>
+
+                    <h3>
+                        Café da Lua
+                    </h3>
+
+                    <p>
+                        Espresso cremoso com espuma
+                        de leite e um toque suave
+                        de baunilha.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 12,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Café da Lua"
+                            data-preco="12.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- CAFÉ 2 -->
+
+            <article class="produto" data-categoria="cafe">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/W4j6yPkB/Sun-Moon-Stars-Latte.jpg"
+                        alt="Capuccino Estelar">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Capuccino Estelar">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        MAIS PEDIDO
+                    </span>
+
+                    <h3>
+                        Capuccino Estelar
+                    </h3>
+
+                    <p>
+                        Capuccino artesanal,
+                        chocolate, leite vaporizado
+                        e canela.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 14,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Capuccino Estelar"
+                            data-preco="14.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- CAFÉ 3 -->
+
+            <article class="produto" data-categoria="cafe">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/6VB7Br2/Mocha.jpg"
+                        alt="Mocha da Meia-Noite">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Mocha da Meia-Noite">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        CHOCOLATE
+                    </span>
+
+                    <h3>
+                        Mocha da Meia-Noite
+                    </h3>
+
+                    <p>
+                        Café espresso com chocolate
+                        cremoso e leite vaporizado.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 15,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Mocha da Meia-Noite"
+                            data-preco="15.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- CHOCOLATE -->
+
+            <article class="produto" data-categoria="bebida">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/FLgFJ7Kb/440578776078114352.jpg"
+                        alt="Chocolate Lunar">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Chocolate Lunar">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        SEM CAFÉ
+                    </span>
+
+                    <h3>
+                        Chocolate Lunar
+                    </h3>
+
+                    <p>
+                        Chocolate quente cremoso
+                        com chantilly e canela.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 13,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Chocolate Lunar"
+                            data-preco="13.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- TORTA -->
+
+            <article class="produto" data-categoria="doce">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/dJrr4N9k/image.jpg"
+                        alt="Torta da Lua">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Torta da Lua">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        DOCE
+                    </span>
+
+                    <h3>
+                        Torta da Lua
+                    </h3>
+
+                    <p>
+                        Torta cremosa de chocolate
+                        com cobertura especial.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 18,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Torta da Lua"
+                            data-preco="18.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- COOKIE -->
+
+            <article class="produto" data-categoria="doce">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/677PvtH1/93238654781836680.jpg"
+                        alt="Cookies Noturnos">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Cookies Noturnos">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        ARTESANAL
+                    </span>
+
+                    <h3>
+                        Cookies Noturnos
+                    </h3>
+
+                    <p>
+                        Cookies artesanais com
+                        gotas de chocolate.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 9,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Cookies Noturnos"
+                            data-preco="9.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- SALGADO -->
+
+            <article class="produto" data-categoria="salgado">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/BKV50HW8/22729173116986193.jpg"
+                        alt="Sanduíche da Biblioteca">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Sanduíche da Biblioteca">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        SALGADO
+                    </span>
+
+                    <h3>
+                        Sanduíche da Biblioteca
+                    </h3>
+
+                    <p>
+                        Pão artesanal, queijo,
+                        frango e molho especial.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 19,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Sanduíche da Biblioteca"
+                            data-preco="19.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- COMBO -->
+
+            <article class="produto" data-categoria="combo">
+
+                <div class="imagem-produto">
+
+                    <img
+                        src="https://i.ibb.co/hFgzwd7C/20969954513105666.jpg"
+                        alt="Combo Leitor Noturno">
+
+                    <button
+                        type="button"
+                        class="favorito"
+                        aria-label="Favoritar Combo Leitor Noturno">
+                        ♡
+                    </button>
+
+                </div>
+
+                <div class="produto-info">
+
+                    <span class="tipo">
+                        COMBO
+                    </span>
+
+                    <h3>
+                        Combo Leitor Noturno
+                    </h3>
+
+                    <p>
+                        Café da Lua + Cookie
+                        + uma pequena surpresa.
+                    </p>
+
+                    <div class="produto-final">
+
+                        <strong>
+                            R$ 21,90
+                        </strong>
+
+                        <button
+                            type="button"
+                            class="btn-adicionar"
+                            data-nome="Combo Leitor Noturno"
+                            data-preco="21.90">
+                            +
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         CARRINHO
+    ========================================= -->
+
+    <button
+        type="button"
+        id="abrirCarrinho"
+        class="botao-carrinho"
+        aria-label="Abrir carrinho">
+
+        🛒
+
+        <span id="contadorCarrinho">
+            0
+        </span>
+
+    </button>
+
+
+    <!-- =========================================
+         MODAL DO CARRINHO
+    ========================================= -->
+
+    <div
+        id="carrinhoModal"
+        class="carrinho-modal"
+        aria-hidden="true">
+
+        <div class="carrinho-conteudo">
+
+            <button
+                type="button"
+                id="fecharCarrinho"
+                class="fechar-carrinho">
+                ×
+            </button>
+
+            <div class="carrinho-titulo">
+
+                <span>☾</span>
+
+                <div>
+                    <small>
+                        SUA SACOLA
+                    </small>
+
+                    <h2>
+                        Pedido da Meia-Noite
+                    </h2>
+                </div>
+
+            </div>
+
+            <div id="listaCarrinho" class="lista-carrinho">
+
+                <p class="carrinho-vazio">
+                    Sua sacola está vazia.
+                    <br>
+                    Escolha algo delicioso para sua leitura ☕
                 </p>
 
             </div>
 
+            <div class="carrinho-resumo">
+
+                <div>
+                    <span>
+                        Total
+                    </span>
+
+                    <strong id="totalCarrinho">
+                        R$ 0,00
+                    </strong>
+                </div>
+
+                <button
+                    type="button"
+                    id="finalizarPedido"
+                    class="btn-finalizar">
+                    FINALIZAR PEDIDO
+                </button>
+
+                <button
+                    type="button"
+                    id="limparCarrinho"
+                    class="btn-limpar">
+                    Limpar sacola
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================
+         CANTINHO
+    ========================================= -->
+
+    <section class="cantinho" id="ambiente">
+
+        <div class="cantinho-imagem">
+
+            <img
+                src="img/cantinho.jpg"
+                alt="Cantinho da Biblioteca da Meia-Noite">
+
+        </div>
+
+        <div class="cantinho-texto">
+
+            <span>
+                ☾ UM LUGAR PARA DESACELERAR
+            </span>
+
+            <h2>
+                Seu cantinho
+                para ficar até a última página.
+            </h2>
+
+            <p>
+                Escolha um livro, peça seu café favorito
+                e encontre um lugar confortável.
+
+                Aqui, o tempo passa mais devagar.
+            </p>
+
+            <div class="beneficios">
+
+                <div>
+                    <span>☔</span>
+                    <p>Sons de chuva</p>
+                </div>
+
+                <div>
+                    <span>🔥</span>
+                    <p>Lareira</p>
+                </div>
+
+                <div>
+                    <span>♫</span>
+                    <p>Música ambiente</p>
+                </div>
+
+                <div>
+                    <span>◷</span>
+                    <p>Pomodoro</p>
+                </div>
+
+            </div>
+
+            <a href="bibiotleca.html" class="botao principal">
+                EXPLORAR BIBLIOTECA
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         EXPERIÊNCIA
+    ========================================= -->
+
+    <section class="experiencia">
+
+        <div class="titulo-secao">
+
+            <span>✦</span>
 
             <div>
 
-                <span>🔥</span>
+                <small>
+                    MAIS QUE UMA CAFETERIA
+                </small>
+
+                <h2>
+                    A Experiência da Meia-Noite
+                </h2>
+
+            </div>
+
+            <span>✦</span>
+
+        </div>
+
+
+        <div class="experiencias">
+
+            <div class="experiencia-item">
+
+                <span>☾</span>
+
+                <h3>
+                    Ambiente noturno
+                </h3>
 
                 <p>
-                    Lareira
+                    Iluminação quente,
+                    estrelas e uma atmosfera tranquila.
                 </p>
 
             </div>
 
+            <div class="experiencia-item">
 
-            <div>
+                <span>📖</span>
+
+                <h3>
+                    Livros
+                </h3>
+
+                <p>
+                    Milhares de histórias
+                    esperando por você.
+                </p>
+
+            </div>
+
+            <div class="experiencia-item">
+
+                <span>☕</span>
+
+                <h3>
+                    Café especial
+                </h3>
+
+                <p>
+                    Bebidas preparadas
+                    para acompanhar sua leitura.
+                </p>
+
+            </div>
+
+            <div class="experiencia-item">
 
                 <span>♫</span>
 
-                <p>
-                    Música ambiente
-                </p>
-
-            </div>
-
-
-            <div>
-
-                <span>◷</span>
+                <h3>
+                    Sons relaxantes
+                </h3>
 
                 <p>
-                    Pomodoro
+                    Música ambiente e
+                    sons de chuva opcionais.
                 </p>
 
             </div>
 
         </div>
 
-
-        <a href="biblioteca.html" class="botao principal">
-
-            EXPLORAR BIBLIOTECA
-
-        </a>
-
-    </div>
-
-</section>
+    </section>
 
 
+    <!-- =========================================
+         PEDIDO
+    ========================================= -->
 
-<!-- =========================================
-     EXPERIÊNCIA
-========================================= -->
-
-<section class="experiencia">
-
-    <div class="titulo-secao">
-
-        <span>✦</span>
+    <section class="pedido">
 
         <div>
 
-            <small>
-                MAIS QUE UMA CAFETERIA
-            </small>
+            <span>
+                ☕
+            </span>
 
             <h2>
-                A Experiência da Meia-Noite
+                Seu café está esperando.
             </h2>
+
+            <p>
+                Escolha seu favorito e transforme
+                sua próxima leitura em uma experiência
+                inesquecível.
+            </p>
+
+            <a href="#cardapio" class="botao principal">
+                VER CARDÁPIO
+            </a>
 
         </div>
 
-        <span>✦</span>
-
-    </div>
+    </section>
 
 
-    <div class="experiencias">
+    <!-- =========================================
+         RODAPÉ
+    ========================================= -->
 
-        <div class="experiencia-item">
+    <footer>
+
+        <div class="footer-logo">
 
             <span>☾</span>
 
-            <h3>
-                Ambiente noturno
-            </h3>
+            <div>
+
+                <strong>
+                    BIBLIOTECA
+                </strong>
+
+                <small>
+                    DA MEIA-NOITE
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-text">
 
             <p>
-                Iluminação quente,
-                estrelas e uma atmosfera tranquila.
+                Um lugar onde histórias
+                encontram pessoas e cafés
+                acompanham grandes momentos.
             </p>
 
-        </div>
-
-
-        <div class="experiencia-item">
-
-            <span>📖</span>
-
-            <h3>
-                Livros
-            </h3>
-
-            <p>
-                Milhares de histórias
-                esperando por você.
-            </p>
+            <div class="social">
+                Instagram • Facebook • Twitter • YouTube
+            </div>
 
         </div>
 
 
-        <div class="experiencia-item">
+        <div class="footer-coluna">
 
-            <span>☕</span>
+            <h4>
+                NAVEGAR
+            </h4>
 
-            <h3>
-                Café especial
-            </h3>
+            <a href="index.html">
+                Início
+            </a>
 
-            <p>
-                Bebidas preparadas
-                para acompanhar sua leitura.
-            </p>
+            <a href="bibiotleca.html">
+                Biblioteca
+            </a>
 
-        </div>
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
 
+            <a href="eventos.html">
+                Eventos
+            </a>
 
-        <div class="experiencia-item">
+            <a href="comunidade.html">
+                Comunidade
+            </a>
 
-            <span>♫</span>
+            <a href="faq.html">
+                Perguntas Frequentes
+            </a>
 
-            <h3>
-                Sons relaxantes
-            </h3>
-
-            <p>
-                Música ambiente e
-                sons de chuva opcionais.
-            </p>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     PEDIDO
-========================================= -->
-
-<section class="pedido">
-
-    <div>
-
-        <span>
-            ☕
-        </span>
-
-        <h2>
-            Seu café está esperando.
-        </h2>
-
-        <p>
-
-            Escolha seu favorito e transforme
-            sua próxima leitura em uma experiência
-            inesquecível.
-
-        </p>
-
-        <a href="#cardapio" class="botao principal">
-
-            VER CARDÁPIO
-
-        </a>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================================
-     RODAPÉ
-========================================= -->
-
-<footer>
-
-    <div class="footer-logo">
-
-        <span>☾</span>
-
-        <div>
-
-            <strong>
-                BIBLIOTECA
-            </strong>
-
-            <small>
-                DA MEIA-NOITE
-            </small>
+            <a href="contato.html">
+                Contato
+            </a>
 
         </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        Onde cada página ilumina a noite
+        e cada café aquece a alma. ☾
 
     </div>
 
 
-    <div class="footer-text">
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
 
-        <p>
+    <script src="cafeteria.js"></script>
 
-            Um lugar onde histórias
-            encontram pessoas e cafés
-            acompanham grandes momentos.
-
-        </p>
-
-        <div class="social">
-
-            Instagram • Facebook • Twitter • YouTube
-
-        </div>
-
-    </div>
-
-
-    <div class="footer-coluna">
-
-        <h4>
-            NAVEGAR
-        </h4>
-
-        <a href="index.html">
-            Início
-        </a>
-
-        <a href="biblioteca.html">
-            Biblioteca
-        </a>
-
-        <a href="cafeteria.html">
-            Cafeteria
-        </a>
-
-        <a href="eventos.html">
-            Eventos
-        </a>
-
-        <a href="comunidade.html">
-            Comunidade
-        </a>
-
-    </div>
-
-</footer>
-
-
-<div class="copyright">
-
-    Onde cada página ilumina a noite
-    e cada café aquece a alma. ☾
-
-</div>
 </body>
 </html>
