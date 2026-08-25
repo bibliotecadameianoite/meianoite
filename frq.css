@@ -1,0 +1,688 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background:
+        radial-gradient(
+            circle at top,
+            #14243b,
+            #07101d 45%,
+            #02060d
+        );
+
+    color: #d8cbb3;
+
+    font-family: "Poppins", sans-serif;
+
+    line-height: 1.7;
+
+}
+
+:root {
+
+    --dourado: #c9954d;
+    --dourado-claro: #efd09a;
+    --texto: #aaa18f;
+    --borda: rgba(201,149,77,.4);
+}
+
+
+/* ================= ESTRELAS ================= */
+
+.stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    opacity: .3;
+
+    background-image:
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        );
+
+    background-size: 90px 90px;
+
+    z-index: -1;
+
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+    min-height: 78px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: rgba(2,7,15,.96);
+
+    border-bottom: 1px solid var(--borda);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.lua {
+
+    font-size: 42px;
+
+}
+
+
+.logo strong {
+    display: block;
+    font-size: 16px;
+}
+
+
+.logo small {
+
+    display: block;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.menu {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+.menu a {
+
+    color: #bdb3a1;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    font-size: 10px;
+
+}
+
+
+.menu a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.acoes {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+.acoes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--borda);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+
+    min-height: 400px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 25px;
+
+    border-bottom: 1px solid var(--borda);
+
+    background:
+
+        linear-gradient(
+            rgba(2,7,15,.5),
+            rgba(2,7,15,.9)
+        );
+
+}
+
+
+.mini-titulo {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.hero h1 {
+
+    margin: 20px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+}
+
+
+.hero p {
+
+    max-width: 600px;
+
+    margin: auto;
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+}
+
+
+/* ================= FAQ ================= */
+
+.faq {
+
+    max-width: 900px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+
+}
+
+
+.titulo-secao {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+.titulo-secao span {
+
+    color: var(--dourado);
+
+}
+
+
+.titulo-secao h2 {
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 32px;
+
+    font-weight: 400;
+
+}
+
+
+.introducao {
+
+    max-width: 600px;
+
+    margin: 20px auto 50px;
+
+    text-align: center;
+
+    color: var(--texto);
+
+    font-size: 12px;
+
+}
+
+
+/* ================= PERGUNTAS ================= */
+
+.perguntas {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+}
+
+
+.pergunta {
+
+    border: 1px solid rgba(201,149,77,.3);
+
+    background: rgba(7,19,33,.8);
+
+}
+
+
+.pergunta button {
+
+    width: 100%;
+
+    padding: 22px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border: none;
+
+    background: transparent;
+
+    color: var(--dourado-claro);
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 12px;
+
+}
+
+
+.pergunta button strong {
+
+    color: var(--dourado);
+
+    font-size: 22px;
+
+    font-weight: 300;
+
+}
+
+
+.resposta {
+
+    max-height: 0;
+
+    overflow: hidden;
+
+    transition: .35s ease;
+
+}
+
+
+.resposta p {
+
+    padding: 0 22px 22px;
+
+    color: #999182;
+
+    font-size: 11px;
+
+}
+
+
+.pergunta.aberta {
+
+    border-color: var(--dourado);
+
+}
+
+
+.pergunta.aberta .resposta {
+
+    max-height: 200px;
+
+}
+
+
+.pergunta.aberta button strong {
+
+    transform: rotate(45deg);
+
+}
+
+
+/* ================= NÃO ENCONTROU ================= */
+
+.nao-encontrou {
+
+    margin-top: 50px;
+
+    padding: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    border: 1px solid var(--borda);
+
+    background: #071321;
+
+}
+
+
+.nao-encontrou > span {
+
+    color: var(--dourado);
+
+    font-size: 38px;
+
+}
+
+
+.nao-encontrou h3 {
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-weight: 400;
+
+}
+
+
+.nao-encontrou p {
+
+    color: var(--texto);
+
+    font-size: 10px;
+
+}
+
+
+.nao-encontrou a {
+
+    margin-left: auto;
+
+    padding: 12px 18px;
+
+    border: 1px solid var(--dourado);
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    padding: 60px 6%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 2fr 1fr 1fr;
+
+    gap: 35px;
+
+    background: #030914;
+
+    border-top: 1px solid var(--borda);
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    gap: 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.footer-logo > span {
+
+    font-size: 45px;
+
+}
+
+
+.footer-logo strong {
+
+    display: block;
+
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.footer-text p {
+
+    max-width: 300px;
+
+    color: #8e8779;
+
+    font-size: 10px;
+
+}
+
+
+.social {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+.footer-coluna h4 {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a {
+
+    color: #898273;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.copyright {
+
+    padding: 18px;
+
+    text-align: center;
+
+    background: #02060d;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 750px) {
+
+    .header {
+
+        flex-wrap: wrap;
+
+        padding: 15px 20px;
+
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        order: 3;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+
+    .menu a {
+
+        padding: 10px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 40px;
+
+    }
+
+
+    .nao-encontrou {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+
+    .nao-encontrou a {
+
+        margin-left: 0;
+
+    }
+
+
+    footer {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
