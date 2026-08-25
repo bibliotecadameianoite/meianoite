@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Biblioteca da Meia-Noite | Biblioteca da Meia-Noite</title>
+
+    <link rel="stylesheet" href="livro.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ESTRELAS -->
+
+    <div class="stars"></div>
+
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+
+            <span class="lua">☾</span>
+
+            <div>
+
+                <strong>BIBLIOTECA</strong>
+
+                <small>DA MEIA-NOITE</small>
+
+            </div>
+
+        </a>
+
+
+        <nav class="menu">
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="bibiotleca.html" class="ativo">
+                Biblioteca
+            </a>
+
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
+
+            <a href="eventos.html">
+                Eventos
+            </a>
+
+            <a href="comunidade.html">
+                Comunidade
+            </a>
+
+        </nav>
+
+
+        <div class="acoes">
+
+            <button title="Pesquisar">
+                ⌕
+            </button>
+
+            <button title="Perfil">
+                ♙
+            </button>
+
+            <button title="Notificações">
+                ♧
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= CONTEÚDO ================= -->
+
+    <main>
+
+
+        <!-- ================= CAMINHO ================= -->
+
+        <div class="breadcrumb">
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <span>›</span>
+
+            <a href="bibiotleca.html">
+                Biblioteca
+            </a>
+
+            <span>›</span>
+
+            <span>
+                A Biblioteca da Meia-Noite
+            </span>
+
+        </div>
+
+
+
+        <!-- ================= LIVRO ================= -->
+
+        <section class="livro-detalhes">
+
+
+            <!-- CAPA -->
+
+            <div class="capa-container">
+
+                <div class="capa-livro">
+
+                    <img
+                        src="https://i.ibb.co/nqCyKVX2/Abiblioteca.png"
+                        alt="Capa de A Biblioteca da Meia-Noite">
+
+                </div>
+
+
+                <button class="btn-favorito">
+
+                    ♡
+                    Adicionar aos favoritos
+
+                </button>
+
+            </div>
+
+
+
+            <!-- INFORMAÇÕES -->
+
+            <div class="informacoes">
+
+
+                <span class="mini-titulo">
+                    ✦ LIVRO EM DESTAQUE ✦
+                </span>
+
+
+                <h1>
+                    A Biblioteca da Meia-Noite
+                </h1>
+
+
+                <h2>
+                    Matt Haig
+                </h2>
+
+
+                <div class="avaliacao">
+
+                    <span>★★★★★</span>
+
+                    <small>
+                        4.8 / 5
+                    </small>
+
+                </div>
+
+
+                <div class="tags">
+
+                    <span>
+                        Ficção
+                    </span>
+
+                    <span>
+                        Drama
+                    </span>
+
+                    <span>
+                        Fantasia
+                    </span>
+
+                </div>
+
+
+                <p class="descricao">
+
+                    Entre a vida e a morte existe uma biblioteca.
+                    E dentro dessa biblioteca, as prateleiras
+                    continuam infinitamente.
+
+                </p>
+
+                <p class="descricao">
+
+                    Nora Seed encontra uma biblioteca misteriosa
+                    onde cada livro oferece a possibilidade de
+                    experimentar uma vida diferente daquela que
+                    poderia ter vivido.
+
+                </p>
+
+
+                <!-- BOTÕES -->
+
+                <div class="botoes">
+
+                    <button
+                        class="btn-principal"
+                        onclick="lerLivro()">
+
+                        📖 LER AGORA
+
+                    </button>
+
+
+                    <button
+                        class="btn-secundario"
+                        onclick="adicionarFavorito()">
+
+                        ♡ FAVORITAR
+
+                    </button>
+
+                </div>
+
+
+                <!-- INFORMAÇÕES -->
+
+                <div class="dados">
+
+                    <div>
+
+                        <small>
+                            AUTOR
+                        </small>
+
+                        <strong>
+                            Matt Haig
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <small>
+                            GÊNERO
+                        </small>
+
+                        <strong>
+                            Ficção / Drama
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <small>
+                            PÁGINAS
+                        </small>
+
+                        <strong>
+                            304
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <small>
+                            IDIOMA
+                        </small>
+
+                        <strong>
+                            Português
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= SOBRE O LIVRO ================= -->
+
+        <section class="sobre-livro">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>
+                    Sobre o livro
+                </h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="texto-livro">
+
+                <p>
+
+                    A Biblioteca da Meia-Noite apresenta uma
+                    reflexão sobre escolhas, arrependimentos,
+                    possibilidades e sobre o significado de
+                    encontrar uma vida que realmente valha a pena.
+
+                </p>
+
+                <p>
+
+                    Cada nova possibilidade leva Nora a descobrir
+                    que pequenas decisões podem transformar
+                    completamente uma história.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= FRASE ================= -->
+
+        <section class="citacao">
+
+            <span>“</span>
+
+            <p>
+
+                Entre infinitas possibilidades,
+                talvez exista uma vida que
+                realmente pareça sua.
+
+            </p>
+
+            <small>
+                Biblioteca da Meia-Noite
+            </small>
+
+        </section>
+
+
+
+        <!-- ================= RECOMENDAÇÕES ================= -->
+
+        <section class="recomendacoes">
+
+            <div class="titulo-secao">
+
+                <span>✦</span>
+
+                <h2>
+                    Você também pode gostar
+                </h2>
+
+                <span>✦</span>
+
+            </div>
+
+
+            <div class="livros-relacionados">
+
+
+                <article>
+
+                    <img
+                        src="https://i.ibb.co/s9zCnP4c/Chat-GPT-Image-25-de-ago-de-2026-10-14-16.png"
+                        alt="Trono de Sombras">
+
+                    <h3>
+                        Trono de Sombras
+                    </h3>
+
+                    <p>
+                        Sarah J. Maas
+                    </p>
+
+                    <a href="livro-trono.html">
+                        Ver livro
+                    </a>
+
+                </article>
+
+
+                <article>
+
+                    <img
+                        src="https://i.ibb.co/FqgBbzh5/Chat-GPT-Image-25-de-ago-de-2026-10-11-51.png"
+                        alt="A Casa entre Neblinas">
+
+                    <h3>
+                        A Casa entre Neblinas
+                    </h3>
+
+                    <p>
+                        Maya Lohan
+                    </p>
+
+                    <a href="livro-casa.html">
+                        Ver livro
+                    </a>
+
+                </article>
+
+
+                <article>
+
+                    <img
+                        src="https://i.ibb.co/C54XQG3Y/The-Name-of-the-Wind.jpg"
+                        alt="Sussurros da Noite">
+
+                    <h3>
+                        Sussurros da Noite
+                    </h3>
+
+                    <p>
+                        Edgar Allan Poe
+                    </p>
+
+                    <a href="livro-sussurros.html">
+                        Ver livro
+                    </a>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <span>☾</span>
+
+            <div>
+
+                <strong>
+                    BIBLIOTECA
+                </strong>
+
+                <small>
+                    DA MEIA-NOITE
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-text">
+
+            <p>
+
+                Um lugar onde histórias encontram
+                pessoas e cafés acompanham
+                grandes momentos.
+
+            </p>
+
+            <div class="social">
+
+                Instagram • Facebook • Twitter • YouTube
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>
+                NAVEGAR
+            </h4>
+
+            <a href="index.html">
+                Início
+            </a>
+
+            <a href="bibiotleca.html">
+                Biblioteca
+            </a>
+
+            <a href="cafeteria.html">
+                Cafeteria
+            </a>
+
+            <a href="eventos.html">
+                Eventos
+            </a>
+
+        </div>
+
+
+        <div class="footer-coluna">
+
+            <h4>
+                INSTITUCIONAL
+            </h4>
+
+            <a href="sobre.html">
+                Sobre nós
+            </a>
+
+            <a href="contato">
+                Contato
+            </a>
+
+            <a href="privacidade.html">
+                Privacidade
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <div class="copyright">
+
+        Onde cada página ilumina a noite
+        e cada café aquece a alma. ☾
+
+    </div>
+
+
+    <script src="livro.js"></script>
+
+</body>
+
+</html>
