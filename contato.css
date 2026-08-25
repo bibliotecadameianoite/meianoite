@@ -1,0 +1,768 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background:
+        radial-gradient(
+            circle at top,
+            #14243b,
+            #07101d 45%,
+            #02060d
+        );
+
+    color: #d8cbb3;
+
+    font-family: "Poppins", sans-serif;
+
+}
+
+:root {
+
+    --dourado: #c9954d;
+    --dourado-claro: #efd09a;
+    --texto: #aaa18f;
+    --borda: rgba(201,149,77,.4);
+
+}
+
+
+/* ================= ESTRELAS ================= */
+
+.stars {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    opacity: .3;
+
+    background-image:
+        radial-gradient(
+            white 1px,
+            transparent 1px
+        );
+
+    background-size: 90px 90px;
+
+    z-index: -1;
+
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+
+    min-height: 78px;
+
+    padding: 0 5%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+
+    background: rgba(2,7,15,.96);
+
+    border-bottom: 1px solid var(--borda);
+
+    backdrop-filter: blur(12px);
+
+}
+
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--dourado-claro);
+
+    text-decoration: none;
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.lua {
+    font-size: 42px;
+}
+
+
+.logo strong {
+    display: block;
+}
+
+
+.logo small {
+
+    display: block;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.menu {
+
+    display: flex;
+
+    gap: 25px;
+
+}
+
+
+.menu a {
+
+    color: #bdb3a1;
+
+    text-decoration: none;
+
+    text-transform: uppercase;
+
+    font-size: 10px;
+
+}
+
+
+.menu a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.acoes {
+
+    display: flex;
+
+    gap: 8px;
+
+}
+
+
+.acoes button {
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    border: 1px solid var(--borda);
+
+    background: transparent;
+
+    color: var(--dourado);
+
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+
+    min-height: 400px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 25px;
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.mini-titulo {
+
+    color: var(--dourado);
+
+    font-family: "Cinzel", serif;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+
+}
+
+
+.hero h1 {
+
+    margin: 20px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 55px;
+
+    font-weight: 400;
+
+}
+
+
+.hero p {
+
+    max-width: 600px;
+
+    margin: auto;
+
+    color: var(--texto);
+
+    font-size: 13px;
+
+}
+
+
+/* ================= CONTATO ================= */
+
+.contato {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 25px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 70px;
+
+}
+
+
+.contato-info h2,
+.formulario h2 {
+
+    margin: 15px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 35px;
+
+    font-weight: 400;
+
+}
+
+
+.contato-info > p {
+
+    max-width: 500px;
+
+    color: var(--texto);
+
+    font-size: 12px;
+
+}
+
+
+/* ================= INFORMAÇÕES ================= */
+
+.informacoes {
+
+    margin-top: 40px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+
+}
+
+
+.info {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+}
+
+
+.info > span {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    border: 1px solid var(--borda);
+
+    color: var(--dourado);
+
+}
+
+
+.info small {
+
+    display: block;
+
+    color: var(--dourado);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.info p {
+
+    color: #a59d8d;
+
+    font-size: 10px;
+
+}
+
+
+/* ================= REDES ================= */
+
+.redes {
+
+    margin-top: 40px;
+
+}
+
+
+.redes > small {
+
+    color: var(--dourado);
+
+    font-size: 8px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.redes div {
+
+    margin-top: 12px;
+
+    display: flex;
+
+    gap: 15px;
+
+}
+
+
+.redes a {
+
+    color: #9c9484;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+}
+
+
+.redes a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+/* ================= FORMULÁRIO ================= */
+
+.formulario {
+
+    padding: 40px;
+
+    background: rgba(7,19,33,.85);
+
+    border: 1px solid var(--borda);
+
+}
+
+
+.campo {
+
+    margin-top: 20px;
+
+}
+
+
+.campo label {
+
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: var(--dourado-claro);
+
+    font-size: 10px;
+
+}
+
+
+.campo input,
+.campo select,
+.campo textarea {
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid rgba(201,149,77,.3);
+
+    outline: none;
+
+    background: #030914;
+
+    color: #d6cbb9;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 11px;
+
+}
+
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+
+    border-color: var(--dourado);
+
+}
+
+
+.campo textarea {
+
+    resize: vertical;
+
+}
+
+
+.btn-enviar {
+
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    border: 1px solid var(--dourado);
+
+    background: var(--dourado);
+
+    color: #080d13;
+
+    cursor: pointer;
+
+    font-family: "Poppins", sans-serif;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.btn-enviar:hover {
+
+    background: var(--dourado-claro);
+
+}
+
+
+#mensagemStatus {
+
+    margin-top: 15px;
+
+    text-align: center;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+/* ================= AJUDA ================= */
+
+.ajuda {
+
+    padding: 80px 25px;
+
+    text-align: center;
+
+    background: #071321;
+
+    border-top: 1px solid var(--borda);
+
+    border-bottom: 1px solid var(--borda);
+
+}
+
+
+.ajuda h2 {
+
+    margin: 15px 0;
+
+    color: var(--dourado-claro);
+
+    font-family: "Playfair Display", serif;
+
+    font-size: 32px;
+
+    font-weight: 400;
+
+}
+
+
+.ajuda p {
+
+    color: var(--texto);
+
+    font-size: 11px;
+
+}
+
+
+.ajuda a {
+
+    display: inline-block;
+
+    margin-top: 25px;
+
+    color: var(--dourado);
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+
+    padding: 60px 6%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 2fr 1fr 1fr;
+
+    gap: 35px;
+
+    background: #030914;
+
+    border-top: 1px solid var(--borda);
+
+}
+
+
+.footer-logo {
+
+    display: flex;
+
+    gap: 10px;
+
+    color: var(--dourado-claro);
+
+    font-family: "Cinzel", serif;
+
+}
+
+
+.footer-logo > span {
+
+    font-size: 45px;
+
+}
+
+
+.footer-logo strong {
+    display: block;
+}
+
+
+.footer-logo small {
+
+    display: block;
+
+    font-size: 8px;
+
+    letter-spacing: 3px;
+
+}
+
+
+.footer-text p {
+
+    max-width: 300px;
+
+    color: #8e8779;
+
+    font-size: 10px;
+
+}
+
+
+.social {
+
+    margin-top: 15px;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+.footer-coluna h4 {
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a {
+
+    color: #898273;
+
+    text-decoration: none;
+
+    font-size: 10px;
+
+}
+
+
+.footer-coluna a:hover {
+
+    color: var(--dourado-claro);
+
+}
+
+
+.copyright {
+
+    padding: 18px;
+
+    text-align: center;
+
+    background: #02060d;
+
+    color: var(--dourado);
+
+    font-size: 10px;
+
+}
+
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 800px) {
+
+    .header {
+
+        flex-wrap: wrap;
+
+        padding: 15px 20px;
+
+    }
+
+
+    .menu {
+
+        width: 100%;
+
+        order: 3;
+
+        justify-content: center;
+
+        overflow-x: auto;
+
+    }
+
+
+    .menu a {
+
+        padding: 10px;
+
+        white-space: nowrap;
+
+    }
+
+
+    .contato {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 40px;
+
+    }
+
+
+    footer {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
