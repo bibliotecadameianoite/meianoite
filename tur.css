@@ -1,0 +1,1535 @@
+/* =========================================
+   BIBLIOTECA DA MEIA-NOITE
+   CSS - PÁGINA DE EVENTOS
+========================================= */
+
+
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: #0b0b16;
+    color: #f5f0e8;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+.cabecalho {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6%;
+
+    background: rgba(9, 9, 20, 0.94);
+
+    border-bottom: 1px solid rgba(212, 175, 55, 0.18);
+
+    backdrop-filter: blur(15px);
+
+    z-index: 1000;
+}
+
+
+/* LOGO */
+
+.logo {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #f3e7c9;
+}
+
+.logo .lua {
+    font-size: 38px;
+    color: #d6b45a;
+}
+
+.logo strong {
+    display: block;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 17px;
+    letter-spacing: 3px;
+}
+
+.logo small {
+    display: block;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    color: #bcae91;
+}
+
+
+/* MENU */
+
+.menu {
+    display: flex;
+    align-items: center;
+
+    gap: 32px;
+}
+
+.menu a {
+    position: relative;
+
+    color: #c9c3b7;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.ativo {
+    color: #d9b85b;
+}
+
+.menu a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -8px;
+
+    width: 0;
+    height: 1px;
+
+    background: #d9b85b;
+
+    transition: 0.3s;
+}
+
+.menu a:hover::after,
+.menu a.ativo::after {
+    width: 100%;
+}
+
+
+/* AÇÕES */
+
+.acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.acoes button {
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgba(212, 175, 55, 0.2);
+
+    border-radius: 50%;
+
+    background: transparent;
+
+    color: #d7d0c3;
+
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+.acoes button:hover {
+    background: rgba(212, 175, 55, 0.1);
+
+    color: #d9b85b;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 130px 8% 90px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(7, 7, 18, 0.98) 0%,
+            rgba(7, 7, 18, 0.86) 45%,
+            rgba(7, 7, 18, 0.35) 100%
+        ),
+        radial-gradient(
+            circle at 75% 40%,
+            #33234d 0%,
+            #111124 45%,
+            #090914 80%
+        );
+}
+
+
+/* Lua decorativa */
+
+.hero::after {
+    content: "☾";
+
+    position: absolute;
+
+    right: 10%;
+    top: 18%;
+
+    font-size: 210px;
+
+    color: rgba(216, 184, 91, 0.08);
+
+    transform: rotate(-15deg);
+}
+
+
+/* Estrelas */
+
+.hero::before {
+    content: "✦     ·        ✧       ·       ✦";
+
+    position: absolute;
+
+    right: 8%;
+    top: 25%;
+
+    color: rgba(235, 210, 140, 0.35);
+
+    font-size: 22px;
+
+    letter-spacing: 18px;
+}
+
+
+/* CONTEÚDO */
+
+.hero-conteudo {
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 760px;
+}
+
+.subtitulo {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: #d8b95e;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+}
+
+.hero h1 {
+    font-family: "Cinzel", serif;
+
+    font-weight: 500;
+
+    font-size: clamp(45px, 6vw, 78px);
+
+    line-height: 1.1;
+
+    color: #f4eee3;
+}
+
+.hero h1 span {
+    display: block;
+
+    color: #d7b95d;
+}
+
+.hero p {
+    max-width: 650px;
+
+    margin: 28px 0 35px;
+
+    color: #bcb6ac;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 15px;
+
+    line-height: 2;
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.botao {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 45px;
+
+    padding: 0 24px;
+
+    border: 1px solid rgba(212, 175, 55, 0.5);
+
+    color: #dfc477;
+
+    font-size: 11px;
+
+    font-weight: 500;
+
+    letter-spacing: 2px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #d1ae51;
+
+    color: #0b0b16;
+
+    transform: translateY(-2px);
+}
+
+.botao.principal {
+    background: #c7a64d;
+
+    color: #0a0a13;
+
+    border-color: #c7a64d;
+
+    font-weight: 500;
+}
+
+.botao.principal:hover {
+    background: #e0c66d;
+
+    border-color: #e0c66d;
+}
+
+
+/* =========================================
+   INTRODUÇÃO
+========================================= */
+
+.introducao {
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 110px 30px;
+
+    text-align: center;
+}
+
+.introducao .linha {
+    width: 60px;
+    height: 1px;
+
+    margin: 0 auto 18px;
+
+    background: #c7a64d;
+}
+
+.introducao > span {
+    color: #c7a64d;
+
+    font-size: 20px;
+}
+
+.introducao h2 {
+    margin: 20px 0;
+
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(27px, 4vw, 42px);
+
+    font-weight: 500;
+
+    color: #eee5d5;
+}
+
+.introducao p {
+    color: #9f9a91;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 14px;
+
+    line-height: 2;
+}
+
+
+/* =========================================
+   SEÇÃO DE EVENTOS
+========================================= */
+
+.eventos {
+    max-width: 1250px;
+
+    margin: auto;
+
+    padding: 80px 30px 120px;
+}
+
+
+/* TÍTULO */
+
+.titulo-secao {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.titulo-secao > span {
+    color: #c7a64d;
+
+    font-size: 18px;
+}
+
+.titulo-secao small {
+    color: #9d8c64;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+}
+
+.titulo-secao h2 {
+    margin-top: 8px;
+
+    font-family: "Cinzel", serif;
+
+    font-weight: 500;
+
+    font-size: 36px;
+
+    color: #eee7da;
+}
+
+
+/* =========================================
+   FILTROS
+========================================= */
+
+.filtros {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-bottom: 50px;
+}
+
+.filtro {
+    padding: 11px 20px;
+
+    border: 1px solid rgba(212, 175, 55, 0.2);
+
+    background: #11111f;
+
+    color: #aaa49a;
+
+    font-size: 12px;
+
+    transition: 0.3s;
+}
+
+.filtro:hover,
+.filtro.ativo {
+    background: rgba(199, 166, 77, 0.12);
+
+    border-color: #c7a64d;
+
+    color: #d7b75c;
+}
+
+
+/* =========================================
+   CARDS DOS EVENTOS
+========================================= */
+
+.evento-card {
+    display: grid;
+
+    grid-template-columns: 280px 100px 1fr;
+
+    min-height: 260px;
+
+    margin-bottom: 25px;
+
+    background: #11111e;
+
+    border: 1px solid rgba(212, 175, 55, 0.12);
+
+    overflow: hidden;
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease,
+        border-color 0.3s,
+        box-shadow 0.3s;
+}
+
+.evento-card.mostrar {
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+.evento-card:hover {
+    border-color: rgba(212, 175, 55, 0.45);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+
+/* DESTAQUE */
+
+.evento-card.destaque {
+    border-color: rgba(212, 175, 55, 0.4);
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =========================================
+   IMAGEM
+========================================= */
+
+.evento-imagem {
+    position: relative;
+
+    min-height: 260px;
+
+    overflow: hidden;
+}
+
+.evento-imagem img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.6s;
+}
+
+.evento-card:hover .evento-imagem img {
+    transform: scale(1.07);
+}
+
+.evento-imagem::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(7, 7, 15, 0.7),
+            transparent 60%
+        );
+}
+
+.categoria {
+    position: absolute;
+
+    left: 15px;
+    bottom: 15px;
+
+    z-index: 2;
+
+    padding: 7px 10px;
+
+    background: rgba(10, 10, 18, 0.85);
+
+    border: 1px solid rgba(212, 175, 55, 0.4);
+
+    color: #d8b95e;
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   DATA
+========================================= */
+
+.evento-data {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    border-right: 1px solid rgba(212, 175, 55, 0.1);
+
+    background: rgba(255, 255, 255, 0.015);
+
+    text-align: center;
+}
+
+.evento-data strong {
+    font-family: "Cinzel", serif;
+
+    font-size: 42px;
+
+    font-weight: 500;
+
+    color: #d9b85e;
+
+    line-height: 1;
+}
+
+.evento-data span {
+    margin-top: 8px;
+
+    color: #8e887d;
+
+    font-size: 10px;
+
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   CONTEÚDO
+========================================= */
+
+.evento-conteudo {
+    padding: 35px 40px;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+.horario {
+    color: #b09552;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+}
+
+.evento-conteudo h3 {
+    margin: 9px 0 10px;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 25px;
+
+    font-weight: 500;
+
+    color: #eee5d5;
+}
+
+.evento-conteudo p {
+    max-width: 650px;
+
+    color: #99948b;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+
+/* LOCAL */
+
+.evento-local {
+    margin-top: 18px;
+
+    color: #a49d91;
+
+    font-size: 11px;
+}
+
+.evento-local span {
+    margin-right: 7px;
+
+    color: #c7a64d;
+}
+
+
+/* FOOTER CARD */
+
+.evento-footer {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: auto;
+
+    padding-top: 20px;
+}
+
+.vagas {
+    color: #7d9b77;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+}
+
+.evento-footer .botao {
+    min-height: 38px;
+
+    padding: 0 18px;
+
+    font-size: 9px;
+}
+
+
+/* BOTÃO INSCRITO */
+
+.botao.inscrito {
+    background: #7d9b77;
+
+    border-color: #7d9b77;
+
+    color: #0b0b16;
+
+    cursor: default;
+}
+
+
+/* =========================================
+   EXPERIÊNCIA
+========================================= */
+
+.experiencia {
+    position: relative;
+
+    min-height: 570px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #302145 0%,
+            #111123 45%,
+            #080812 100%
+        );
+}
+
+.experiencia::before {
+    content: "✦       ·          ✧        ·       ✦";
+
+    position: absolute;
+
+    top: 90px;
+
+    left: 0;
+
+    width: 100%;
+
+    text-align: center;
+
+    color: rgba(217, 184, 94, 0.3);
+
+    letter-spacing: 35px;
+}
+
+.experiencia-conteudo {
+    max-width: 700px;
+
+    padding: 60px 30px;
+}
+
+.lua-grande {
+    display: block;
+
+    margin-bottom: 20px;
+
+    color: #d5b45c;
+
+    font-size: 65px;
+}
+
+.experiencia small {
+    color: #a79466;
+
+    font-size: 10px;
+
+    letter-spacing: 4px;
+}
+
+.experiencia h2 {
+    margin: 18px 0;
+
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(35px, 5vw, 55px);
+
+    font-weight: 500;
+
+    line-height: 1.2;
+}
+
+.experiencia h2 span {
+    display: block;
+
+    color: #d5b45c;
+}
+
+.experiencia p {
+    margin-bottom: 30px;
+
+    color: #aaa49a;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   CALENDÁRIO
+========================================= */
+
+.calendario {
+    max-width: 1050px;
+
+    margin: auto;
+
+    padding: 110px 30px;
+}
+
+
+/* MÊS */
+
+.mes {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    margin-bottom: 35px;
+}
+
+.mes h3 {
+    min-width: 180px;
+
+    text-align: center;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    color: #d9c58f;
+}
+
+.mes button {
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgba(212, 175, 55, 0.25);
+
+    background: transparent;
+
+    color: #c7a64d;
+
+    font-size: 25px;
+
+    transition: 0.3s;
+}
+
+.mes button:hover {
+    background: #c7a64d;
+
+    color: #0b0b16;
+}
+
+
+/* DIAS */
+
+.dias {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+}
+
+.dia {
+    min-height: 150px;
+
+    padding: 22px;
+
+    background: #11111e;
+
+    border: 1px solid rgba(212, 175, 55, 0.12);
+
+    transition: 0.3s;
+}
+
+.dia:hover {
+    transform: translateY(-5px);
+
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.dia span {
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 27px;
+
+    color: #c7a64d;
+}
+
+.dia strong {
+    display: block;
+
+    color: #ded8cc;
+
+    font-size: 12px;
+
+    font-weight: 500;
+}
+
+.dia small {
+    display: block;
+
+    margin-top: 10px;
+
+    color: #8e887d;
+
+    font-size: 10px;
+}
+
+
+/* =========================================
+   NEWSLETTER
+========================================= */
+
+.newsletter {
+    padding: 100px 30px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            rgba(18, 16, 29, 0.94),
+            rgba(18, 16, 29, 0.94)
+        ),
+        radial-gradient(
+            circle at center,
+            #33234c,
+            #0c0c17
+        );
+}
+
+.newsletter > div {
+    max-width: 700px;
+
+    margin: auto;
+}
+
+.newsletter span {
+    color: #c7a64d;
+
+    font-size: 20px;
+}
+
+.newsletter h2 {
+    margin: 18px 0 12px;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 35px;
+
+    font-weight: 500;
+}
+
+.newsletter p {
+    margin-bottom: 30px;
+
+    color: #9e998f;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+.newsletter form {
+    display: flex;
+
+    max-width: 600px;
+
+    margin: auto;
+}
+
+.newsletter input {
+    flex: 1;
+
+    height: 50px;
+
+    padding: 0 18px;
+
+    border: 1px solid rgba(212, 175, 55, 0.25);
+
+    outline: none;
+
+    background: #0d0d18;
+
+    color: #eee;
+
+    font-size: 12px;
+}
+
+.newsletter input:focus {
+    border-color: #c7a64d;
+}
+
+.newsletter input::placeholder {
+    color: #66635d;
+}
+
+.newsletter button {
+    height: 50px;
+
+    padding: 0 25px;
+
+    border: 1px solid #c7a64d;
+
+    background: #c7a64d;
+
+    color: #0b0b16;
+
+    font-size: 10px;
+
+    font-weight: 500;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+
+.newsletter button:hover {
+    background: #dfc469;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    display: grid;
+
+    grid-template-columns: 2fr 2fr 1fr 1fr 1fr;
+
+    gap: 45px;
+
+    padding: 70px 7%;
+
+    background: #07070f;
+
+    border-top: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+
+/* LOGO FOOTER */
+
+.footer-logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.footer-logo > span {
+    font-size: 40px;
+
+    color: #c7a64d;
+}
+
+.footer-logo strong {
+    display: block;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 16px;
+
+    letter-spacing: 3px;
+}
+
+.footer-logo small {
+    display: block;
+
+    color: #817b71;
+
+    font-size: 8px;
+
+    letter-spacing: 4px;
+}
+
+
+/* TEXTO FOOTER */
+
+.footer-text p {
+    max-width: 280px;
+
+    color: #817d76;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 12px;
+
+    line-height: 1.8;
+}
+
+.social {
+    margin-top: 20px;
+
+    color: #9f8750;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+}
+
+
+/* COLUNAS */
+
+.footer-coluna {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+.footer-coluna h4 {
+    margin-bottom: 10px;
+
+    color: #c7a64d;
+
+    font-size: 10px;
+
+    letter-spacing: 2px;
+}
+
+.footer-coluna a {
+    color: #817d76;
+
+    font-size: 11px;
+
+    transition: 0.3s;
+}
+
+.footer-coluna a:hover {
+    color: #d4b75f;
+
+    transform: translateX(3px);
+}
+
+
+/* =========================================
+   COPYRIGHT
+========================================= */
+
+.copyright {
+    padding: 20px;
+
+    text-align: center;
+
+    background: #05050c;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+
+    color: #66635e;
+
+    font-family: "Libre Baskerville", serif;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   DESTAQUE DA PESQUISA
+========================================= */
+
+.evento-card.destaque-pesquisa {
+    animation: destaquePesquisa 1.5s ease;
+
+    border-color: #d8b95e;
+}
+
+@keyframes destaquePesquisa {
+
+    0% {
+        box-shadow: 0 0 0 rgba(216, 185, 94, 0);
+    }
+
+    50% {
+        box-shadow:
+            0 0 35px rgba(216, 185, 94, 0.35);
+    }
+
+    100% {
+        box-shadow: 0 0 0 rgba(216, 185, 94, 0);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVIDADE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .menu {
+        gap: 18px;
+    }
+
+    .cabecalho {
+        padding: 0 3%;
+    }
+
+    .evento-card {
+        grid-template-columns: 230px 85px 1fr;
+    }
+
+    footer {
+        grid-template-columns: 2fr 2fr 1fr 1fr;
+    }
+
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+
+    .cabecalho {
+        height: auto;
+
+        min-height: 75px;
+
+        flex-wrap: wrap;
+
+        padding: 15px 5%;
+    }
+
+    .menu {
+        order: 3;
+
+        width: 100%;
+
+        justify-content: center;
+
+        padding-top: 12px;
+
+        overflow-x: auto;
+    }
+
+    .menu a {
+        white-space: nowrap;
+    }
+
+    .hero {
+        padding-top: 160px;
+    }
+
+    .evento-card {
+        grid-template-columns: 220px 80px 1fr;
+    }
+
+    .dias {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 650px) {
+
+    .cabecalho {
+        position: relative;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+    .menu {
+        gap: 18px;
+
+        justify-content: flex-start;
+    }
+
+    .acoes {
+        position: absolute;
+
+        right: 20px;
+
+        top: 18px;
+    }
+
+    .hero {
+        min-height: 650px;
+
+        padding: 80px 25px;
+
+        text-align: center;
+    }
+
+    .hero-conteudo {
+        margin: auto;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .introducao {
+        padding: 75px 25px;
+    }
+
+    .eventos {
+        padding: 60px 18px 80px;
+    }
+
+    .titulo-secao {
+        gap: 10px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 28px;
+    }
+
+    .filtros {
+        justify-content: flex-start;
+
+        overflow-x: auto;
+
+        padding-bottom: 8px;
+
+        flex-wrap: nowrap;
+    }
+
+    .filtro {
+        white-space: nowrap;
+    }
+
+    .evento-card {
+        display: block;
+    }
+
+    .evento-imagem {
+        height: 230px;
+
+        min-height: 230px;
+    }
+
+    .evento-data {
+        flex-direction: row;
+
+        justify-content: flex-start;
+
+        gap: 10px;
+
+        padding: 15px 25px;
+
+        border-right: none;
+
+        border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    }
+
+    .evento-data strong {
+        font-size: 30px;
+    }
+
+    .evento-data span {
+        margin-top: 0;
+    }
+
+    .evento-conteudo {
+        padding: 25px;
+    }
+
+    .evento-footer {
+        gap: 15px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .dias {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter form {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .newsletter input,
+    .newsletter button {
+        width: 100%;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 55px 25px;
+    }
+
+}
+
+
+/* =========================================
+   CELULARES PEQUENOS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo strong {
+        font-size: 14px;
+    }
+
+    .logo small {
+        font-size: 7px;
+    }
+
+    .acoes {
+        gap: 3px;
+    }
+
+    .acoes button {
+        width: 32px;
+        height: 32px;
+
+        font-size: 15px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .evento-conteudo h3 {
+        font-size: 22px;
+    }
+
+}
